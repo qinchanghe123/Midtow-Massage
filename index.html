@@ -1,3363 +1,751 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Midtow Massage | Bodywork, Couple Massage & Foot Rub in Tulsa</title>
-  <meta
-    name="description"
-    content="Book bodywork, couple massage and foot rub appointments at Midtow Massage in Tulsa, Oklahoma. Open 8:30 AM to 10:30 PM."
-  />
-  <meta name="theme-color" content="#10251f" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-
-  <style>
-    /* =========================================================
-       ROOT & RESET
-    ========================================================= */
-    :root {
-      --forest: #10251f;
-      --forest-soft: #19372e;
-      --forest-light: #295244;
-      --ink: #14211d;
-      --gold: #c8a86b;
-      --gold-light: #ead9af;
-      --ivory: #f7f3ea;
-      --cream: #ede5d6;
-      --white: #ffffff;
-      --muted: #65716c;
-      --line: rgba(200, 168, 107, 0.3);
-      --shadow: 0 26px 70px rgba(10, 27, 22, 0.14);
-      --shadow-soft: 0 14px 40px rgba(10, 27, 22, 0.09);
-      --radius-lg: 32px;
-      --radius-md: 22px;
-      --radius-sm: 14px;
-      --container: 1240px;
-      --transition: 320ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 90px;
-    }
-
-    body {
-      margin: 0;
-      overflow-x: hidden;
-      background: var(--ivory);
-      color: var(--ink);
-      font-family: "Manrope", sans-serif;
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    body.menu-open {
-      overflow: hidden;
-    }
-
-    img {
-      display: block;
-      width: 100%;
-      max-width: 100%;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button,
-    input,
-    select,
-    textarea {
-      font: inherit;
-    }
-
-    button {
-      cursor: pointer;
-    }
-
-    section {
-      position: relative;
-      padding: clamp(76px, 9vw, 132px) 0;
-    }
-
-    .container {
-      width: min(calc(100% - 40px), var(--container));
-      margin-inline: auto;
-    }
-
-    .section-kicker,
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      margin: 0 0 16px;
-      color: var(--gold);
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.19em;
-      text-transform: uppercase;
-    }
-
-    .eyebrow {
-      color: var(--gold-light);
-    }
-
-    .section-kicker::before,
-    .eyebrow::before {
-      width: 34px;
-      height: 1px;
-      background: currentColor;
-      content: "";
-    }
-
-    .section-title {
-      max-width: 820px;
-      margin: 0;
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(2.7rem, 6vw, 5.4rem);
-      font-weight: 600;
-      line-height: 0.98;
-      letter-spacing: -0.035em;
-    }
-
-    .section-copy {
-      max-width: 680px;
-      margin: 24px 0 0;
-      color: var(--muted);
-      font-size: clamp(1rem, 1.4vw, 1.12rem);
-    }
-
-    .button-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .btn,
-    .anywhere-book-now-button {
-      min-height: 52px;
-      display: inline-flex !important;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 14px 25px !important;
-      border: 1px solid transparent !important;
-      border-radius: 999px !important;
-      font-family: "Manrope", sans-serif !important;
-      font-size: 0.84rem !important;
-      font-weight: 700 !important;
-      line-height: 1.2 !important;
-      letter-spacing: 0.06em !important;
-      text-transform: uppercase;
-      cursor: pointer !important;
-      transition:
-        transform var(--transition),
-        background var(--transition),
-        border-color var(--transition),
-        color var(--transition),
-        box-shadow var(--transition) !important;
-    }
-
-    .btn:hover,
-    .anywhere-book-now-button:hover {
-      transform: translateY(-3px);
-    }
-
-    /*
-      Setmore button theme override.
-      !important ensures the luxury theme colors replace the default inline styles.
-    */
-    #Anywhere_button_iframe.anywhere-book-now-button {
-      background: linear-gradient(
-        135deg,
-        var(--gold-light),
-        var(--gold)
-      ) !important;
-      color: var(--forest) !important;
-      border-color: rgba(255, 255, 255, 0.16) !important;
-      box-shadow: 0 14px 34px rgba(200, 168, 107, 0.3) !important;
-    }
-
-    #Anywhere_button_iframe.anywhere-book-now-button:hover {
-      background: linear-gradient(
-        135deg,
-        #f2e4bd,
-        #d3b475
-      ) !important;
-      box-shadow: 0 18px 42px rgba(200, 168, 107, 0.42) !important;
-    }
-
-    #Anywhere_button_iframe.anywhere-book-now-button:focus-visible,
-    .btn:focus-visible,
-    .setmore-trigger:focus-visible {
-      outline: 3px solid rgba(234, 217, 175, 0.58);
-      outline-offset: 4px;
-    }
-
-    .btn-primary,
-    .setmore-trigger {
-      background: linear-gradient(135deg, var(--gold-light), var(--gold));
-      color: var(--forest);
-      border: 0;
-      box-shadow: 0 12px 28px rgba(200, 168, 107, 0.28);
-    }
-
-    .btn-outline {
-      border-color: rgba(255, 255, 255, 0.44) !important;
-      background: rgba(255, 255, 255, 0.08);
-      color: var(--white);
-      backdrop-filter: blur(12px);
-    }
-
-    .btn-dark {
-      background: var(--forest);
-      color: var(--white);
-    }
-
-    .btn-light {
-      border-color: rgba(16, 37, 31, 0.18) !important;
-      background: rgba(255, 255, 255, 0.64);
-      color: var(--forest);
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(26px);
-      transition:
-        opacity 800ms ease,
-        transform 800ms cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: none;
-    }
-
-    /* =========================================================
-       HEADER
-    ========================================================= */
-    .site-header {
-      position: fixed;
-      z-index: 1000;
-      top: 0;
-      left: 0;
-      width: 100%;
-      border-bottom: 1px solid transparent;
-      color: var(--white);
-      transition:
-        background var(--transition),
-        border-color var(--transition),
-        box-shadow var(--transition);
-    }
-
-    .site-header.scrolled {
-      border-color: rgba(200, 168, 107, 0.16);
-      background: rgba(13, 34, 28, 0.92);
-      box-shadow: 0 10px 32px rgba(6, 20, 16, 0.14);
-      backdrop-filter: blur(18px);
-    }
-
-    .nav-shell {
-      min-height: 84px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand {
-      display: inline-flex;
-      flex-direction: column;
-      line-height: 1;
-    }
-
-    .brand-name {
-      font-family: "Cormorant Garamond", serif;
-      font-size: 2rem;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-    }
-
-    .brand-caption {
-      margin-top: 5px;
-      color: var(--gold-light);
-      font-size: 0.56rem;
-      font-weight: 700;
-      letter-spacing: 0.26em;
-      text-transform: uppercase;
-    }
-
-    .desktop-nav {
-      display: flex;
-      align-items: center;
-      gap: clamp(15px, 1.8vw, 28px);
-    }
-
-    .desktop-nav a {
-      position: relative;
-      padding: 10px 0;
-      color: rgba(255, 255, 255, 0.85);
-      font-size: 0.76rem;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-    }
-
-    .desktop-nav a::after {
-      position: absolute;
-      bottom: 4px;
-      left: 0;
-      width: 0;
-      height: 1px;
-      background: var(--gold);
-      content: "";
-      transition: width var(--transition);
-    }
-
-    .desktop-nav a:hover::after {
-      width: 100%;
-    }
-
-    .nav-book {
-      padding: 11px 19px;
-      border: 1px solid rgba(234, 217, 175, 0.55);
-      border-radius: 999px;
-      background: transparent;
-      color: var(--gold-light);
-      font-size: 0.74rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      transition: var(--transition);
-    }
-
-    .nav-book:hover {
-      background: var(--gold);
-      color: var(--forest);
-    }
-
-    .menu-toggle {
-      width: 48px;
-      height: 48px;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--white);
-    }
-
-    .menu-toggle-lines,
-    .menu-toggle-lines::before,
-    .menu-toggle-lines::after {
-      width: 20px;
-      height: 1.5px;
-      display: block;
-      background: currentColor;
-      transition: var(--transition);
-    }
-
-    .menu-toggle-lines {
-      position: relative;
-    }
-
-    .menu-toggle-lines::before,
-    .menu-toggle-lines::after {
-      position: absolute;
-      left: 0;
-      content: "";
-    }
-
-    .menu-toggle-lines::before {
-      top: -6px;
-    }
-
-    .menu-toggle-lines::after {
-      top: 6px;
-    }
-
-    .menu-toggle[aria-expanded="true"] .menu-toggle-lines {
-      background: transparent;
-    }
-
-    .menu-toggle[aria-expanded="true"] .menu-toggle-lines::before {
-      top: 0;
-      transform: rotate(45deg);
-    }
-
-    .menu-toggle[aria-expanded="true"] .menu-toggle-lines::after {
-      top: 0;
-      transform: rotate(-45deg);
-    }
-
-    .mobile-panel {
-      position: fixed;
-      z-index: 999;
-      inset: 0;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 110px 32px 52px;
-      background:
-        radial-gradient(
-          circle at 80% 10%,
-          rgba(200, 168, 107, 0.2),
-          transparent 30%
-        ),
-        var(--forest);
-      color: var(--white);
-      opacity: 0;
-      visibility: hidden;
-      transform: translateY(-14px);
-      transition:
-        opacity var(--transition),
-        visibility var(--transition),
-        transform var(--transition);
-    }
-
-    .mobile-panel.open {
-      opacity: 1;
-      visibility: visible;
-      transform: none;
-    }
-
-    .mobile-panel nav {
-      display: grid;
-      gap: 9px;
-    }
-
-    .mobile-panel nav a {
-      padding: 7px 0;
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(2.1rem, 9vw, 3.4rem);
-      line-height: 1;
-    }
-
-    .mobile-book {
-      width: 100%;
-      margin-top: 24px;
-    }
-
-    .mobile-contact {
-      margin-top: 32px;
-      padding-top: 24px;
-      border-top: 1px solid rgba(255, 255, 255, 0.13);
-      color: rgba(255, 255, 255, 0.7);
-      font-size: 0.84rem;
-    }
-
-    /* =========================================================
-       HERO
-    ========================================================= */
-    .hero {
-      min-height: 100svh;
-      display: flex;
-      align-items: flex-end;
-      overflow: hidden;
-      padding: 154px 0 74px;
-      background: var(--forest);
-      color: var(--white);
-    }
-
-    .hero-slide {
-      position: absolute;
-      inset: 0;
-      background-position: center;
-      background-size: cover;
-      opacity: 0;
-      transform: scale(1.04);
-      transition:
-        opacity 1.6s ease,
-        transform 7s linear;
-    }
-
-    .hero-slide.active {
-      opacity: 1;
-      transform: scale(1.1);
-    }
-
-    .hero::before {
-      position: absolute;
-      z-index: 1;
-      inset: 0;
-      background:
-        linear-gradient(
-          90deg,
-          rgba(8, 24, 19, 0.91) 0%,
-          rgba(8, 24, 19, 0.59) 48%,
-          rgba(8, 24, 19, 0.22) 100%
-        ),
-        linear-gradient(
-          0deg,
-          rgba(8, 24, 19, 0.87) 0%,
-          transparent 52%
-        );
-      content: "";
-    }
-
-    .hero::after {
-      position: absolute;
-      z-index: 1;
-      top: 18%;
-      right: -8%;
-      width: 440px;
-      height: 440px;
-      border-radius: 50%;
-      background: rgba(200, 168, 107, 0.17);
-      filter: blur(95px);
-      content: "";
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 900px;
-    }
-
-    .hero h1 {
-      max-width: 900px;
-      margin: 22px 0 24px;
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(4rem, 9.4vw, 8.7rem);
-      font-weight: 600;
-      line-height: 0.82;
-      letter-spacing: -0.055em;
-    }
-
-    .hero h1 span {
-      color: var(--gold-light);
-      font-style: italic;
-      font-weight: 500;
-    }
-
-    .hero-copy {
-      max-width: 650px;
-      margin: 0 0 34px;
-      color: rgba(255, 255, 255, 0.78);
-      font-size: clamp(1.02rem, 1.6vw, 1.2rem);
-    }
-
-    .trust-strip {
-      position: relative;
-      z-index: 2;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      margin-top: 62px;
-      border: 1px solid rgba(255, 255, 255, 0.13);
-      border-radius: var(--radius-md);
-      background: rgba(255, 255, 255, 0.07);
-      backdrop-filter: blur(18px);
-    }
-
-    .trust-item {
-      min-height: 98px;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 20px;
-    }
-
-    .trust-item + .trust-item {
-      border-left: 1px solid rgba(255, 255, 255, 0.13);
-    }
-
-    .trust-number {
-      color: var(--gold-light);
-      font-family: "Cormorant Garamond", serif;
-      font-size: 1.8rem;
-      line-height: 1;
-    }
-
-    .trust-item strong {
-      display: block;
-      font-size: 0.82rem;
-      letter-spacing: 0.05em;
-    }
-
-    .trust-item span:last-child {
-      display: block;
-      margin-top: 3px;
-      color: rgba(255, 255, 255, 0.58);
-      font-size: 0.72rem;
-    }
-
-    /* =========================================================
-       ABOUT
-    ========================================================= */
-    .intro {
-      overflow: hidden;
-      background:
-        radial-gradient(
-          circle at 15% 80%,
-          rgba(200, 168, 107, 0.12),
-          transparent 28%
-        ),
-        var(--ivory);
-    }
-
-    .intro-grid {
-      display: grid;
-      grid-template-columns: 0.95fr 1.05fr;
-      align-items: center;
-      gap: clamp(52px, 8vw, 110px);
-    }
-
-    .image-composition {
-      position: relative;
-      min-height: 620px;
-    }
-
-    .image-main {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 77%;
-      height: 82%;
-      overflow: hidden;
-      border-radius: 160px 160px 28px 28px;
-      box-shadow: var(--shadow);
-    }
-
-    .image-small {
-      position: absolute;
-      right: 0;
-      bottom: 0;
-      width: 53%;
-      height: 48%;
-      overflow: hidden;
-      border: 10px solid var(--ivory);
-      border-radius: 28px;
-      box-shadow: var(--shadow-soft);
-    }
-
-    .image-main img,
-    .image-small img {
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .floating-seal {
-      position: absolute;
-      z-index: 2;
-      top: 11%;
-      right: 4%;
-      width: 132px;
-      aspect-ratio: 1;
-      display: grid;
-      place-items: center;
-      border: 1px solid rgba(200, 168, 107, 0.45);
-      border-radius: 50%;
-      background: rgba(16, 37, 31, 0.93);
-      color: var(--gold-light);
-      text-align: center;
-      box-shadow: 0 18px 42px rgba(11, 29, 23, 0.2);
-    }
-
-    .floating-seal strong {
-      display: block;
-      font-family: "Cormorant Garamond", serif;
-      font-size: 1.6rem;
-      line-height: 1;
-    }
-
-    .floating-seal span {
-      display: block;
-      margin-top: 6px;
-      font-size: 0.56rem;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-    }
-
-    .about-copy > p {
-      color: var(--muted);
-      font-size: 1.02rem;
-    }
-
-    .about-highlights {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      margin-top: 36px;
-    }
-
-    .about-card {
-      padding: 24px 18px;
-      border: 1px solid rgba(16, 37, 31, 0.08);
-      border-radius: 18px;
-      background: rgba(255, 255, 255, 0.58);
-      box-shadow: 0 10px 30px rgba(15, 42, 34, 0.04);
-    }
-
-    .about-card-number {
-      margin-bottom: 13px;
-      color: var(--gold);
-      font-family: "Cormorant Garamond", serif;
-      font-size: 2.1rem;
-      line-height: 1;
-    }
-
-    .about-card h3 {
-      margin: 0 0 7px;
-      font-family: "Cormorant Garamond", serif;
-      font-size: 1.45rem;
-    }
-
-    .about-card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.82rem;
-      line-height: 1.65;
-    }
-
-    /* =========================================================
-       EXPERIENCE
-    ========================================================= */
-    .experience {
-      overflow: hidden;
-      background: var(--forest);
-      color: var(--white);
-    }
-
-    .experience::before {
-      position: absolute;
-      top: -160px;
-      left: -120px;
-      width: 480px;
-      height: 480px;
-      border-radius: 50%;
-      background: rgba(200, 168, 107, 0.13);
-      filter: blur(110px);
-      content: "";
-    }
-
-    .experience .section-copy {
-      color: rgba(255, 255, 255, 0.62);
-    }
-
-    .experience-heading {
-      display: grid;
-      grid-template-columns: 1fr 0.55fr;
-      align-items: end;
-      gap: 46px;
-    }
-
-    .experience-quote {
-      padding-left: 28px;
-      border-left: 1px solid var(--gold);
-      color: rgba(255, 255, 255, 0.69);
-      font-family: "Cormorant Garamond", serif;
-      font-size: 1.35rem;
-      line-height: 1.35;
-    }
-
-    .ritual-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      margin-top: 64px;
-    }
-
-    .ritual-card {
-      position: relative;
-      min-height: 365px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      overflow: hidden;
-      padding: 28px;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: var(--radius-md);
-      background:
-        linear-gradient(
-          180deg,
-          transparent 22%,
-          rgba(8, 24, 19, 0.92) 100%
-        ),
-        var(--card-image) center / cover;
-      transition:
-        transform var(--transition),
-        border-color var(--transition);
-    }
-
-    .ritual-card:hover {
-      z-index: 2;
-      border-color: rgba(200, 168, 107, 0.45);
-      transform: translateY(-8px);
-    }
-
-    .ritual-index {
-      position: absolute;
-      top: 24px;
-      right: 24px;
-      color: var(--gold-light);
-      font-family: "Cormorant Garamond", serif;
-      font-size: 1.25rem;
-    }
-
-    .ritual-card h3 {
-      margin: 0 0 10px;
-      font-family: "Cormorant Garamond", serif;
-      font-size: 2rem;
-      line-height: 1;
-    }
-
-    .ritual-card p {
-      margin: 0;
-      color: rgba(255, 255, 255, 0.64);
-      font-size: 0.86rem;
-    }
-
-    /* =========================================================
-       SERVICES
-    ========================================================= */
-    .services {
-      background:
-        linear-gradient(
-          180deg,
-          var(--ivory),
-          #f3eee4 48%,
-          var(--ivory)
-        );
-    }
-
-    .services-heading {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 40px;
-    }
-
-    .pricing-note {
-      max-width: 355px;
-      padding: 22px 24px;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background: rgba(255, 255, 255, 0.54);
-      color: var(--muted);
-      font-size: 0.82rem;
-    }
-
-    .pricing-note strong {
-      display: block;
-      margin-bottom: 4px;
-      color: var(--forest);
-      font-size: 0.9rem;
-    }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
-      margin-top: 58px;
-    }
-
-    .service-card {
-      overflow: hidden;
-      border: 1px solid rgba(16, 37, 31, 0.08);
-      border-radius: var(--radius-lg);
-      background: rgba(255, 255, 255, 0.84);
-      box-shadow: var(--shadow-soft);
-      transition:
-        transform var(--transition),
-        box-shadow var(--transition);
-    }
-
-    .service-card:hover {
-      transform: translateY(-8px);
-      box-shadow: var(--shadow);
-    }
-
-    .service-carousel {
-      position: relative;
-      height: 330px;
-      overflow: hidden;
-      background: #d8d0c1;
-    }
-
-    .service-carousel img {
-      position: absolute;
-      inset: 0;
-      height: 100%;
-      object-fit: cover;
-      opacity: 0;
-      transform: scale(1.02);
-      transition:
-        opacity 800ms ease,
-        transform 5.5s linear;
-    }
-
-    .service-carousel img.active {
-      opacity: 1;
-      transform: scale(1.08);
-    }
-
-    .service-carousel::after {
-      position: absolute;
-      inset: auto 0 0;
-      height: 42%;
-      background: linear-gradient(transparent, rgba(7, 24, 18, 0.52));
-      content: "";
-    }
-
-    .service-label {
-      position: absolute;
-      z-index: 2;
-      top: 18px;
-      left: 18px;
-      padding: 8px 12px;
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      border-radius: 999px;
-      background: rgba(9, 30, 23, 0.5);
-      color: var(--white);
-      font-size: 0.64rem;
-      font-weight: 700;
-      letter-spacing: 0.13em;
-      text-transform: uppercase;
-      backdrop-filter: blur(10px);
-    }
-
-    .carousel-dots {
-      position: absolute;
-      z-index: 3;
-      right: 18px;
-      bottom: 18px;
-      display: flex;
-      gap: 7px;
-    }
-
-    .carousel-dot {
-      width: 7px;
-      height: 7px;
-      padding: 0;
-      border: 0;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.42);
-      transition: var(--transition);
-    }
-
-    .carousel-dot.active {
-      width: 22px;
-      border-radius: 99px;
-      background: var(--gold-light);
-    }
-
-    .service-content {
-      padding: 30px;
-    }
-
-    .service-heading-row {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .service-content h3 {
-      margin: 0;
-      color: var(--forest);
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(2rem, 3vw, 2.65rem);
-      line-height: 1;
-    }
-
-    .service-type {
-      color: var(--gold);
-      font-size: 0.65rem;
-      font-weight: 700;
-      letter-spacing: 0.13em;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-
-    .service-description {
-      min-height: 110px;
-      margin: 20px 0 24px;
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-
-    .service-benefit {
-      margin-bottom: 23px;
-      padding: 16px;
-      border-left: 2px solid var(--gold);
-      background: rgba(200, 168, 107, 0.08);
-      color: #4d5d56;
-      font-size: 0.8rem;
-    }
-
-    .price-table {
-      display: grid;
-      gap: 8px;
-      margin-bottom: 25px;
-    }
-
-    .price-header,
-    .price-row {
-      display: grid;
-      grid-template-columns: 1fr 0.75fr 0.75fr;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .price-header {
-      padding: 0 12px 4px;
-      color: var(--muted);
-      font-size: 0.64rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .price-row {
-      padding: 12px;
-      border-radius: 12px;
-      background: #f4efe5;
-    }
-
-    .price-row span:first-child {
-      font-size: 0.81rem;
-      font-weight: 700;
-    }
-
-    .price-row strong {
-      color: var(--forest);
-      font-size: 0.95rem;
-      text-align: center;
-    }
-
-    .price-row strong.cash-price {
-      color: #8a682d;
-    }
-
-    .service-card .setmore-trigger {
-      width: 100%;
-    }
-
-    /* =========================================================
-       GALLERY
-    ========================================================= */
-    .gallery-section {
-      overflow: hidden;
-      padding-top: 50px;
-      background: var(--ivory);
-    }
-
-    .gallery-head {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 30px;
-      margin-bottom: 44px;
-    }
-
-    .gallery-head .section-copy {
-      max-width: 440px;
-      text-align: right;
-    }
-
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr 0.8fr;
-      grid-template-rows: 290px 290px;
-      gap: 16px;
-    }
-
-    .gallery-item {
-      position: relative;
-      overflow: hidden;
-      margin: 0;
-      border-radius: var(--radius-md);
-      background: #cfc5b3;
-    }
-
-    .gallery-item:first-child {
-      grid-row: span 2;
-    }
-
-    .gallery-item:nth-child(4) {
-      grid-column: span 2;
-    }
-
-    .gallery-item img {
-      height: 100%;
-      object-fit: cover;
-      transition: transform 1s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .gallery-item:hover img {
-      transform: scale(1.06);
-    }
-
-    .gallery-overlay {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      align-items: flex-end;
-      padding: 22px;
-      background: linear-gradient(
-        transparent 48%,
-        rgba(7, 24, 18, 0.72)
-      );
-      color: var(--white);
-      opacity: 0;
-      transition: opacity var(--transition);
-    }
-
-    .gallery-item:hover .gallery-overlay {
-      opacity: 1;
-    }
-
-    .gallery-overlay span {
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    /* =========================================================
-       BOOKING
-    ========================================================= */
-    .booking {
-      overflow: hidden;
-      background:
-        radial-gradient(
-          circle at 80% 10%,
-          rgba(200, 168, 107, 0.16),
-          transparent 32%
-        ),
-        #e9e0d1;
-    }
-
-    .booking-shell {
-      display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
-      overflow: hidden;
-      border: 1px solid rgba(16, 37, 31, 0.08);
-      border-radius: 38px;
-      background: var(--white);
-      box-shadow: var(--shadow);
-    }
-
-    .booking-visual {
-      position: relative;
-      min-height: 650px;
-      overflow: hidden;
-      background:
-        linear-gradient(
-          180deg,
-          rgba(10, 30, 23, 0.45),
-          rgba(10, 30, 23, 0.94)
-        ),
-        url("https://i.pinimg.com/1200x/dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e.jpg")
-        center / cover;
-    }
-
-    .booking-visual-content {
-      position: absolute;
-      inset: auto 0 0;
-      padding: clamp(34px, 5vw, 62px);
-      color: var(--white);
-    }
-
-    .booking-visual h3 {
-      margin: 16px 0 14px;
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(2.8rem, 5vw, 4.8rem);
-      line-height: 0.94;
-    }
-
-    .booking-visual p {
-      max-width: 480px;
-      margin: 0;
-      color: rgba(255, 255, 255, 0.66);
-      font-size: 0.9rem;
-    }
-
-    .booking-content {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: clamp(38px, 6vw, 78px);
-    }
-
-    .booking-content h2 {
-      margin: 18px 0 22px;
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(3rem, 5vw, 5rem);
-      line-height: 0.92;
-    }
-
-    .booking-content > p {
-      margin: 0;
-      color: var(--muted);
-    }
-
-    .booking-steps {
-      display: grid;
-      gap: 16px;
-      margin: 34px 0;
-    }
-
-    .booking-step {
-      display: grid;
-      grid-template-columns: 42px 1fr;
-      gap: 16px;
-      align-items: start;
-      padding-bottom: 16px;
-      border-bottom: 1px solid rgba(16, 37, 31, 0.1);
-    }
-
-    .booking-step-number {
-      width: 42px;
-      height: 42px;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--line);
-      border-radius: 50%;
-      color: var(--gold);
-      font-family: "Cormorant Garamond", serif;
-      font-size: 1.25rem;
-    }
-
-    .booking-step h3 {
-      margin: 0 0 4px;
-      font-family: "Cormorant Garamond", serif;
-      font-size: 1.45rem;
-    }
-
-    .booking-step p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.8rem;
-    }
-
-    .booking-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      align-items: center;
-    }
-
-    .booking-actions .setmore-trigger {
-      min-width: 190px;
-    }
-
-    .hours-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 13px 17px;
-      border: 1px solid rgba(16, 37, 31, 0.12);
-      border-radius: 999px;
-      color: var(--forest);
-      font-size: 0.76rem;
-      font-weight: 700;
-    }
-
-    .hours-pill::before {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--gold);
-      box-shadow: 0 0 0 5px rgba(200, 168, 107, 0.14);
-      content: "";
-    }
-
-    /* =========================================================
-       REVIEWS
-    ========================================================= */
-    .reviews {
-      overflow: hidden;
-      background: var(--forest);
-      color: var(--white);
-    }
-
-    .reviews-head {
-      max-width: 760px;
-      margin: 0 auto 46px;
-      text-align: center;
-    }
-
-    .reviews-head .section-kicker {
-      justify-content: center;
-    }
-
-    .reviews-head .section-kicker::before {
-      display: none;
-    }
-
-    .reviews-head .section-title {
-      margin-inline: auto;
-    }
-
-    .marquee-row {
-      display: flex;
-      width: max-content;
-      gap: 18px;
-      margin: 18px 0;
-      animation: marquee-left 48s linear infinite;
-    }
-
-    .marquee-row.reverse {
-      animation-name: marquee-right;
-      transform: translateX(-50%);
-    }
-
-    .review-card {
-      width: min(390px, calc(100vw - 50px));
-      min-height: 190px;
-      flex: none;
-      padding: 26px;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 20px;
-      background: rgba(255, 255, 255, 0.06);
-      backdrop-filter: blur(10px);
-    }
-
-    .review-stars {
-      color: var(--gold-light);
-      font-size: 0.75rem;
-      letter-spacing: 0.18em;
-    }
-
-    .review-card blockquote {
-      margin: 16px 0 18px;
-      color: rgba(255, 255, 255, 0.76);
-      font-family: "Cormorant Garamond", serif;
-      font-size: 1.22rem;
-      line-height: 1.4;
-    }
-
-    .review-card cite {
-      color: var(--gold-light);
-      font-size: 0.66rem;
-      font-style: normal;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .marquee-wrap:hover .marquee-row {
-      animation-play-state: paused;
-    }
-
-    @keyframes marquee-left {
-      from {
-        transform: translateX(0);
-      }
-      to {
-        transform: translateX(calc(-50% - 9px));
-      }
-    }
-
-    @keyframes marquee-right {
-      from {
-        transform: translateX(calc(-50% - 9px));
-      }
-      to {
-        transform: translateX(0);
-      }
-    }
-
-    /* =========================================================
-       FAQ
-    ========================================================= */
-    .faq {
-      background: var(--ivory);
-    }
-
-    .faq-layout {
-      display: grid;
-      grid-template-columns: 0.72fr 1.28fr;
-      gap: clamp(48px, 8vw, 110px);
-    }
-
-    .faq-aside {
-      position: sticky;
-      top: 120px;
-      align-self: start;
-    }
-
-    .faq-contact {
-      margin-top: 30px;
-      padding: 24px;
-      border-radius: 18px;
-      background: var(--forest);
-      color: var(--white);
-    }
-
-    .faq-contact p {
-      margin: 0 0 14px;
-      color: rgba(255, 255, 255, 0.62);
-      font-size: 0.83rem;
-    }
-
-    .faq-contact a {
-      color: var(--gold-light);
-      font-weight: 700;
-    }
-
-    .accordion {
-      border-top: 1px solid rgba(16, 37, 31, 0.15);
-    }
-
-    .faq-item {
-      border-bottom: 1px solid rgba(16, 37, 31, 0.15);
-    }
-
-    .faq-question {
-      width: 100%;
-      min-height: 92px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      padding: 22px 0;
-      border: 0;
-      background: transparent;
-      color: var(--forest);
-      text-align: left;
-    }
-
-    .faq-question span:first-child {
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(1.35rem, 2.2vw, 1.8rem);
-      font-weight: 600;
-    }
-
-    .faq-icon {
-      position: relative;
-      width: 32px;
-      height: 32px;
-      flex: none;
-      border: 1px solid rgba(16, 37, 31, 0.16);
-      border-radius: 50%;
-    }
-
-    .faq-icon::before,
-    .faq-icon::after {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 12px;
-      height: 1px;
-      background: var(--forest);
-      content: "";
-      transform: translate(-50%, -50%);
-      transition: transform var(--transition);
-    }
-
-    .faq-icon::after {
-      transform: translate(-50%, -50%) rotate(90deg);
-    }
-
-    .faq-question[aria-expanded="true"] .faq-icon::after {
-      transform: translate(-50%, -50%);
-    }
-
-    .faq-answer {
-      display: grid;
-      grid-template-rows: 0fr;
-      transition: grid-template-rows 420ms ease;
-    }
-
-    .faq-answer > div {
-      overflow: hidden;
-    }
-
-    .faq-answer p {
-      max-width: 760px;
-      margin: 0;
-      padding: 0 50px 28px 0;
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-
-    .faq-item.open .faq-answer {
-      grid-template-rows: 1fr;
-    }
-
-    /* =========================================================
-       CONTACT
-    ========================================================= */
-    .contact {
-      padding-top: 60px;
-      background: #ebe2d4;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 0.92fr 1.08fr;
-      overflow: hidden;
-      border-radius: 34px;
-      background: var(--white);
-      box-shadow: var(--shadow);
-    }
-
-    .contact-details {
-      padding: clamp(38px, 6vw, 72px);
-    }
-
-    .contact-details h2 {
-      margin: 18px 0 22px;
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(3rem, 5vw, 5rem);
-      line-height: 0.92;
-    }
-
-    .contact-details > p {
-      color: var(--muted);
-    }
-
-    .contact-list {
-      display: grid;
-      gap: 0;
-      margin: 34px 0;
-      border-top: 1px solid rgba(16, 37, 31, 0.11);
-    }
-
-    .contact-row {
-      display: grid;
-      grid-template-columns: 110px 1fr;
-      gap: 20px;
-      padding: 18px 0;
-      border-bottom: 1px solid rgba(16, 37, 31, 0.11);
-    }
-
-    .contact-row dt {
-      color: var(--gold);
-      font-size: 0.66rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .contact-row dd {
-      margin: 0;
-      color: var(--forest);
-      font-size: 0.9rem;
-    }
-
-    .map-wrap {
-      min-height: 620px;
-      background: #d4c9b8;
-    }
-
-    .map-wrap iframe {
-      width: 100%;
-      height: 100%;
-      min-height: 620px;
-      display: block;
-      border: 0;
-      filter: saturate(0.7) contrast(0.95);
-    }
-
-    /* =========================================================
-       FOOTER
-    ========================================================= */
-    .footer {
-      padding: 72px 0 26px;
-      background: #0b1d18;
-      color: var(--white);
-    }
-
-    .footer-top {
-      display: grid;
-      grid-template-columns: 1.2fr 0.7fr 0.8fr;
-      gap: 48px;
-      padding-bottom: 48px;
-    }
-
-    .footer-brand h2 {
-      margin: 0;
-      font-family: "Cormorant Garamond", serif;
-      font-size: clamp(2.8rem, 5vw, 4.6rem);
-      line-height: 1;
-    }
-
-    .footer-brand p {
-      max-width: 430px;
-      margin: 18px 0 0;
-      color: rgba(255, 255, 255, 0.54);
-      font-size: 0.88rem;
-    }
-
-    .footer-column h3 {
-      margin: 0 0 18px;
-      color: var(--gold-light);
-      font-size: 0.68rem;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-    }
-
-    .footer-links {
-      display: grid;
-      gap: 10px;
-    }
-
-    .footer-links a,
-    .footer-links span {
-      color: rgba(255, 255, 255, 0.66);
-      font-size: 0.84rem;
-    }
-
-    .footer-links a:hover {
-      color: var(--gold-light);
-    }
-
-    .footer-bottom {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      padding-top: 24px;
-      border-top: 1px solid rgba(255, 255, 255, 0.09);
-      color: rgba(255, 255, 255, 0.38);
-      font-size: 0.7rem;
-    }
-
-    .footer-bottom a {
-      color: var(--gold-light);
-    }
-
-    /* =========================================================
-       RESPONSIVE
-    ========================================================= */
-    @media (max-width: 1080px) {
-      .desktop-nav,
-      .nav-book {
-        display: none;
-      }
-
-      .menu-toggle {
-        display: inline-flex;
-      }
-
-      .intro-grid,
-      .booking-shell,
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .image-composition {
-        width: min(100%, 720px);
-        margin-inline: auto;
-      }
-
-      .ritual-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .services-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .service-card:last-child {
-        grid-column: 1 / -1;
-        max-width: calc(50% - 12px);
-        margin-inline: auto;
-      }
-
-      .booking-visual {
-        min-height: 520px;
-      }
-
-      .map-wrap,
-      .map-wrap iframe {
-        min-height: 500px;
-      }
-    }
-
-    @media (max-width: 820px) {
-      .hero {
-        align-items: center;
-        padding-top: 130px;
-      }
-
-      .trust-strip {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .trust-item:nth-child(3) {
-        border-top: 1px solid rgba(255, 255, 255, 0.13);
-        border-left: 0;
-      }
-
-      .trust-item:nth-child(4) {
-        border-top: 1px solid rgba(255, 255, 255, 0.13);
-      }
-
-      .experience-heading,
-      .faq-layout {
-        grid-template-columns: 1fr;
-      }
-
-      .faq-aside {
-        position: static;
-      }
-
-      .services-heading,
-      .gallery-head {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      .gallery-head .section-copy {
-        text-align: left;
-      }
-
-      .gallery-grid {
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: 340px 230px 230px;
-      }
-
-      .gallery-item:first-child {
-        grid-column: span 2;
-        grid-row: auto;
-      }
-
-      .gallery-item:nth-child(4) {
-        grid-column: span 2;
-      }
-
-      .footer-top {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .footer-brand {
-        grid-column: 1 / -1;
-      }
-    }
-
-    @media (max-width: 680px) {
-      .container {
-        width: min(calc(100% - 28px), var(--container));
-      }
-
-      section {
-        padding: 78px 0;
-      }
-
-      .nav-shell {
-        min-height: 74px;
-      }
-
-      .brand-name {
-        font-size: 1.7rem;
-      }
-
-      .hero {
-        min-height: 920px;
-        padding-bottom: 38px;
-      }
-
-      .hero::before {
-        background:
-          linear-gradient(
-            180deg,
-            rgba(8, 24, 19, 0.68) 0%,
-            rgba(8, 24, 19, 0.55) 35%,
-            rgba(8, 24, 19, 0.94) 100%
-          );
-      }
-
-      .hero h1 {
-        font-size: clamp(3.75rem, 18vw, 5.6rem);
-      }
-
-      .button-row {
-        flex-direction: column;
-      }
-
-      .button-row .btn,
-      .button-row .anywhere-book-now-button {
-        width: 100%;
-      }
-
-      .trust-strip {
-        margin-top: 40px;
-      }
-
-      .trust-item {
-        min-height: 84px;
-        padding: 15px 13px;
-      }
-
-      .trust-number {
-        display: none;
-      }
-
-      .image-composition {
-        min-height: 500px;
-      }
-
-      .image-main {
-        width: 84%;
-        height: 78%;
-        border-radius: 100px 100px 24px 24px;
-      }
-
-      .image-small {
-        width: 58%;
-        height: 43%;
-        border-width: 7px;
-      }
-
-      .floating-seal {
-        top: 7%;
-        width: 105px;
-      }
-
-      .about-highlights,
-      .ritual-grid,
-      .services-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .service-card:last-child {
-        grid-column: auto;
-        max-width: none;
-      }
-
-      .service-carousel {
-        height: 300px;
-      }
-
-      .service-description {
-        min-height: auto;
-      }
-
-      .gallery-grid {
-        grid-template-columns: 1fr;
-        grid-template-rows: repeat(4, 290px);
-      }
-
-      .gallery-item:first-child,
-      .gallery-item:nth-child(4) {
-        grid-column: auto;
-      }
-
-      .booking-shell,
-      .contact-grid {
-        border-radius: 24px;
-      }
-
-      .booking-visual {
-        min-height: 470px;
-      }
-
-      .booking-actions {
-        align-items: stretch;
-        flex-direction: column;
-      }
-
-      .booking-actions .setmore-trigger,
-      .booking-actions .btn,
-      .hours-pill {
-        width: 100%;
-      }
-
-      .contact-row {
-        grid-template-columns: 1fr;
-        gap: 7px;
-      }
-
-      .map-wrap,
-      .map-wrap iframe {
-        min-height: 430px;
-      }
-
-      .footer-top {
-        grid-template-columns: 1fr;
-      }
-
-      .footer-brand {
-        grid-column: auto;
-      }
-
-      .footer-bottom {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      .faq-answer p {
-        padding-right: 0;
-      }
-    }
-
-    @media (max-width: 420px) {
-      .trust-strip {
-        grid-template-columns: 1fr;
-      }
-
-      .trust-item + .trust-item {
-        border-top: 1px solid rgba(255, 255, 255, 0.13);
-        border-left: 0;
-      }
-
-      .price-header,
-      .price-row {
-        grid-template-columns: 1fr 0.72fr 0.72fr;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      *,
-      *::before,
-      *::after {
-        scroll-behavior: auto !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-      }
-
-      .reveal {
-        opacity: 1;
-        transform: none;
-      }
-    }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Midtow Massage | Bodywork, Couple Massage &amp; Foot Rub in Tulsa</title>
+<meta name="description" content="Book bodywork, couple massage and foot rub appointments at Midtow Massage in Tulsa, Oklahoma. Open 8:30 AM to 10:30 PM." />
+<meta name="theme-color" content="#10251f" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+/* ROOT & RESET */
+:root{--forest:#10251f;--forest-soft:#19372e;--forest-light:#295244;--ink:#14211d;--gold:#c8a86b;--gold-light:#ead9af;--ivory:#f7f3ea;--cream:#ede5d6;--white:#fff;--muted:#65716c;--line:rgba(200,168,107,.3);--shadow:0 26px 70px rgba(10,27,22,.14);--shadow-soft:0 14px 40px rgba(10,27,22,.09);--radius-lg:32px;--radius-md:22px;--radius-sm:14px;--container:1240px;--transition:320ms cubic-bezier(.22,1,.36,1)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;overflow-x:hidden;background:var(--ivory);color:var(--ink);font-family:"Manrope",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+body.menu-open{overflow:hidden}
+img{display:block;width:100%;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+section{position:relative;padding:clamp(76px,9vw,132px) 0}
+.container{width:min(calc(100% - 40px),var(--container));margin-inline:auto}
+.section-kicker,.eyebrow{display:inline-flex;align-items:center;gap:10px;margin:0 0 16px;color:var(--gold);font-size:.76rem;font-weight:700;letter-spacing:.19em;text-transform:uppercase}
+.eyebrow{color:var(--gold-light)}
+.section-kicker::before,.eyebrow::before{width:34px;height:1px;background:currentColor;content:""}
+.section-title{max-width:820px;margin:0;font-family:"Cormorant Garamond",serif;font-size:clamp(2.7rem,6vw,5.4rem);font-weight:600;line-height:.98;letter-spacing:-.035em}
+.section-copy{max-width:680px;margin:24px 0 0;color:var(--muted);font-size:clamp(1rem,1.4vw,1.12rem)}
+.button-row{display:flex;flex-wrap:wrap;gap:14px}
+.btn,.anywhere-book-now-button{min-height:52px;display:inline-flex!important;align-items:center;justify-content:center;gap:10px;padding:14px 25px!important;border:1px solid transparent!important;border-radius:999px!important;font-family:"Manrope",sans-serif!important;font-size:.84rem!important;font-weight:700!important;line-height:1.2!important;letter-spacing:.06em!important;text-transform:uppercase;cursor:pointer!important;transition:transform var(--transition),background var(--transition),border-color var(--transition),color var(--transition),box-shadow var(--transition)!important}
+.btn:hover,.anywhere-book-now-button:hover{transform:translateY(-3px)}
+#Anywhere_button_iframe.anywhere-book-now-button{background:linear-gradient(135deg,var(--gold-light),var(--gold))!important;color:var(--forest)!important;border-color:rgba(255,255,255,.16)!important;box-shadow:0 14px 34px rgba(200,168,107,.3)!important}
+#Anywhere_button_iframe.anywhere-book-now-button:hover{background:linear-gradient(135deg,#f2e4bd,#d3b475)!important;box-shadow:0 18px 42px rgba(200,168,107,.42)!important}
+#Anywhere_button_iframe.anywhere-book-now-button:focus-visible,.btn:focus-visible,.setmore-trigger:focus-visible{outline:3px solid rgba(234,217,175,.58);outline-offset:4px}
+.btn-primary,.setmore-trigger{background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--forest);border:0;box-shadow:0 12px 28px rgba(200,168,107,.28)}
+.btn-outline{border-color:rgba(255,255,255,.44)!important;background:rgba(255,255,255,.08);color:var(--white);backdrop-filter:blur(12px)}
+.btn-dark{background:var(--forest);color:var(--white)}
+.btn-light{border-color:rgba(16,37,31,.18)!important;background:rgba(255,255,255,.64);color:var(--forest)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity 800ms ease,transform 800ms cubic-bezier(.22,1,.36,1)}
+.reveal.visible{opacity:1;transform:none}
+/* HEADER */
+.site-header{position:fixed;z-index:1000;top:0;left:0;width:100%;border-bottom:1px solid transparent;color:var(--white);transition:background var(--transition),border-color var(--transition),box-shadow var(--transition)}
+.site-header.scrolled{border-color:rgba(200,168,107,.16);background:rgba(13,34,28,.92);box-shadow:0 10px 32px rgba(6,20,16,.14);backdrop-filter:blur(18px)}
+.nav-shell{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-flex;flex-direction:column;line-height:1}
+.brand-name{font-family:"Cormorant Garamond",serif;font-size:2rem;font-weight:700;letter-spacing:.02em}
+.brand-caption{margin-top:5px;color:var(--gold-light);font-size:.56rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase}
+.desktop-nav{display:flex;align-items:center;gap:clamp(15px,1.8vw,28px)}
+.desktop-nav a{position:relative;padding:10px 0;color:rgba(255,255,255,.85);font-size:.76rem;font-weight:600;letter-spacing:.05em}
+.desktop-nav a::after{position:absolute;bottom:4px;left:0;width:0;height:1px;background:var(--gold);content:"";transition:width var(--transition)}
+.desktop-nav a:hover::after{width:100%}
+.nav-book{padding:11px 19px;border:1px solid rgba(234,217,175,.55);border-radius:999px;background:transparent;color:var(--gold-light);font-size:.74rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:var(--transition)}
+.nav-book:hover{background:var(--gold);color:var(--forest)}
+.menu-toggle{width:48px;height:48px;display:none;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.28);border-radius:50%;background:rgba(255,255,255,.06);color:var(--white)}
+.menu-toggle-lines,.menu-toggle-lines::before,.menu-toggle-lines::after{width:20px;height:1.5px;display:block;background:currentColor;transition:var(--transition)}
+.menu-toggle-lines{position:relative}
+.menu-toggle-lines::before,.menu-toggle-lines::after{position:absolute;left:0;content:""}
+.menu-toggle-lines::before{top:-6px}
+.menu-toggle-lines::after{top:6px}
+.menu-toggle[aria-expanded="true"] .menu-toggle-lines{background:transparent}
+.menu-toggle[aria-expanded="true"] .menu-toggle-lines::before{top:0;transform:rotate(45deg)}
+.menu-toggle[aria-expanded="true"] .menu-toggle-lines::after{top:0;transform:rotate(-45deg)}
+.mobile-panel{position:fixed;z-index:999;inset:0;display:flex;flex-direction:column;justify-content:center;padding:110px 32px 52px;background:radial-gradient(circle at 80% 10%,rgba(200,168,107,.2),transparent 30%),var(--forest);color:var(--white);opacity:0;visibility:hidden;transform:translateY(-14px);transition:opacity var(--transition),visibility var(--transition),transform var(--transition)}
+.mobile-panel.open{opacity:1;visibility:visible;transform:none}
+.mobile-panel nav{display:grid;gap:9px}
+.mobile-panel nav a{padding:7px 0;font-family:"Cormorant Garamond",serif;font-size:clamp(2.1rem,9vw,3.4rem);line-height:1}
+.mobile-book{width:100%;margin-top:24px}
+.mobile-contact{margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.13);color:rgba(255,255,255,.7);font-size:.84rem}
+/* HERO */
+.hero{min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;padding:154px 0 74px;background:var(--forest);color:var(--white)}
+.hero-slide{position:absolute;inset:0;background-position:center;background-size:cover;opacity:0;transform:scale(1.04);transition:opacity 1.6s ease,transform 7s linear}
+.hero-slide.active{opacity:1;transform:scale(1.1)}
+.hero::before{position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,rgba(8,24,19,.91) 0%,rgba(8,24,19,.59) 48%,rgba(8,24,19,.22) 100%),linear-gradient(0deg,rgba(8,24,19,.87) 0%,transparent 52%);content:"";pointer-events:none}
+.hero::after{position:absolute;z-index:1;top:18%;right:-8%;width:440px;height:440px;border-radius:50%;background:rgba(200,168,107,.17);filter:blur(95px);content:"";pointer-events:none}
+.hero-content{position:relative;z-index:2;max-width:900px}
+.hero h1{max-width:900px;margin:22px 0 24px;font-family:"Cormorant Garamond",serif;font-size:clamp(4rem,9.4vw,8.7rem);font-weight:600;line-height:.82;letter-spacing:-.055em}
+.hero h1 span{color:var(--gold-light);font-style:italic;font-weight:500}
+.hero-copy{max-width:650px;margin:0 0 34px;color:rgba(255,255,255,.78);font-size:clamp(1.02rem,1.6vw,1.2rem)}
+.trust-strip{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:62px;border:1px solid rgba(255,255,255,.13);border-radius:var(--radius-md);background:rgba(255,255,255,.07);backdrop-filter:blur(18px)}
+.trust-item{min-height:98px;display:flex;align-items:center;gap:14px;padding:20px}
+.trust-item+.trust-item{border-left:1px solid rgba(255,255,255,.13)}
+.trust-number{color:var(--gold-light);font-family:"Cormorant Garamond",serif;font-size:1.8rem;line-height:1}
+.trust-item strong{display:block;font-size:.82rem;letter-spacing:.05em}
+.trust-item span:last-child{display:block;margin-top:3px;color:rgba(255,255,255,.58);font-size:.72rem}
+/* New hero carousel controls */
+.hero-controls[hidden]{display:none}
+.hero-controls{position:relative;z-index:3;display:flex;align-items:center;justify-content:flex-end;gap:12px;margin-top:20px}
+.hero-arrow,.hero-pause{min-width:38px;height:38px;display:grid;place-items:center;padding:0 10px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(16,37,31,.5);color:var(--gold-light);font-weight:700;line-height:1;backdrop-filter:blur(10px)}
+.hero-arrow:hover,.hero-pause:hover{background:var(--gold);color:var(--forest)}
+.hero-dots{display:flex;align-items:center;gap:5px}
+.hero-dot{width:24px;height:32px;display:grid;place-items:center;padding:0;border:0;background:transparent}
+.hero-dot::after{width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.55);content:"";transition:width var(--transition),background var(--transition)}
+.hero-dot.active::after{width:20px;background:var(--gold-light)}
+.hero-controls button:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
+/* ABOUT */
+.intro{overflow:hidden;background:radial-gradient(circle at 15% 80%,rgba(200,168,107,.12),transparent 28%),var(--ivory)}
+.intro-grid{display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:clamp(52px,8vw,110px)}
+.image-composition{position:relative;min-height:620px}
+.image-main{position:absolute;top:0;left:0;width:77%;height:82%;overflow:hidden;border-radius:160px 160px 28px 28px;box-shadow:var(--shadow)}
+.image-small{position:absolute;right:0;bottom:0;width:53%;height:48%;overflow:hidden;border:10px solid var(--ivory);border-radius:28px;box-shadow:var(--shadow-soft)}
+.image-main img,.image-small img{height:100%;object-fit:cover}
+.floating-seal{position:absolute;z-index:2;top:11%;right:4%;width:132px;aspect-ratio:1;display:grid;place-items:center;border:1px solid rgba(200,168,107,.45);border-radius:50%;background:rgba(16,37,31,.93);color:var(--gold-light);text-align:center;box-shadow:0 18px 42px rgba(11,29,23,.2)}
+.floating-seal strong{display:block;font-family:"Cormorant Garamond",serif;font-size:1.6rem;line-height:1}
+.floating-seal span{display:block;margin-top:6px;font-size:.56rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.about-copy>p{color:var(--muted);font-size:1.02rem}
+.about-highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+.about-card{padding:24px 18px;border:1px solid rgba(16,37,31,.08);border-radius:18px;background:rgba(255,255,255,.58);box-shadow:0 10px 30px rgba(15,42,34,.04)}
+.about-card-number{margin-bottom:13px;color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:2.1rem;line-height:1}
+.about-card h3{margin:0 0 7px;font-family:"Cormorant Garamond",serif;font-size:1.45rem}
+.about-card p{margin:0;color:var(--muted);font-size:.82rem;line-height:1.65}
+/* EXPERIENCE */
+.experience{overflow:hidden;background:var(--forest);color:var(--white)}
+.experience::before{position:absolute;top:-160px;left:-120px;width:480px;height:480px;border-radius:50%;background:rgba(200,168,107,.13);filter:blur(110px);content:""}
+.experience .section-copy{color:rgba(255,255,255,.62)}
+.experience-heading{display:grid;grid-template-columns:1fr .55fr;align-items:end;gap:46px}
+.experience-quote{padding-left:28px;border-left:1px solid var(--gold);color:rgba(255,255,255,.69);font-family:"Cormorant Garamond",serif;font-size:1.35rem;line-height:1.35}
+.ritual-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:64px}
+.ritual-card{position:relative;min-height:365px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;padding:28px;border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-md);background:linear-gradient(180deg,transparent 22%,rgba(8,24,19,.92) 100%),var(--card-image) center/cover;transition:transform var(--transition),border-color var(--transition)}
+.ritual-card:hover{z-index:2;border-color:rgba(200,168,107,.45);transform:translateY(-8px)}
+.ritual-index{position:absolute;top:24px;right:24px;color:var(--gold-light);font-family:"Cormorant Garamond",serif;font-size:1.25rem}
+.ritual-card h3{margin:0 0 10px;font-family:"Cormorant Garamond",serif;font-size:2rem;line-height:1}
+.ritual-card p{margin:0;color:rgba(255,255,255,.64);font-size:.86rem}
+/* SERVICES */
+.services{background:linear-gradient(180deg,var(--ivory),#f3eee4 48%,var(--ivory))}
+.services-heading{display:flex;align-items:end;justify-content:space-between;gap:40px}
+.pricing-note{max-width:355px;padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.54);color:var(--muted);font-size:.82rem}
+.pricing-note strong{display:block;margin-bottom:4px;color:var(--forest);font-size:.9rem}
+.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:58px}
+.service-card{overflow:hidden;border:1px solid rgba(16,37,31,.08);border-radius:var(--radius-lg);background:rgba(255,255,255,.84);box-shadow:var(--shadow-soft);transition:transform var(--transition),box-shadow var(--transition)}
+.service-card:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.service-carousel{position:relative;height:330px;overflow:hidden;background:#d8d0c1}
+.service-carousel img{position:absolute;inset:0;height:100%;object-fit:cover;opacity:0;transform:scale(1.02);transition:opacity 800ms ease,transform 5.5s linear}
+.service-carousel img.active{opacity:1;transform:scale(1.08)}
+.service-carousel::after{position:absolute;inset:auto 0 0;height:42%;background:linear-gradient(transparent,rgba(7,24,18,.52));content:""}
+.service-label{position:absolute;z-index:2;top:18px;left:18px;padding:8px 12px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(9,30,23,.5);color:var(--white);font-size:.64rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;backdrop-filter:blur(10px)}
+.carousel-dots{position:absolute;z-index:3;right:18px;bottom:18px;display:flex;gap:7px}
+.carousel-dot{width:7px;height:7px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.42);transition:var(--transition)}
+.carousel-dot.active{width:22px;border-radius:99px;background:var(--gold-light)}
+.service-content{padding:30px}
+.service-heading-row{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+.service-content h3{margin:0;color:var(--forest);font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,3vw,2.65rem);line-height:1}
+.service-type{color:var(--gold);font-size:.65rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;white-space:nowrap}
+.service-description{min-height:110px;margin:20px 0 24px;color:var(--muted);font-size:.88rem}
+.service-benefit{margin-bottom:23px;padding:16px;border-left:2px solid var(--gold);background:rgba(200,168,107,.08);color:#4d5d56;font-size:.8rem}
+.price-table{display:grid;gap:8px;margin-bottom:25px}
+.price-header,.price-row{display:grid;grid-template-columns:1fr .75fr .75fr;align-items:center;gap:8px}
+.price-header{padding:0 12px 4px;color:var(--muted);font-size:.64rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.price-row{padding:12px;border-radius:12px;background:#f4efe5}
+.price-row span:first-child{font-size:.81rem;font-weight:700}
+.price-row strong{color:var(--forest);font-size:.95rem;text-align:center}
+.price-row strong.cash-price{color:#8a682d}
+.service-card .setmore-trigger{width:100%}
+/* GALLERY */
+.gallery-section{overflow:hidden;padding-top:50px;background:var(--ivory)}
+.gallery-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:44px}
+.gallery-head .section-copy{max-width:440px;text-align:right}
+.gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:290px 290px;gap:16px}
+.gallery-item{position:relative;overflow:hidden;margin:0;border-radius:var(--radius-md);background:#cfc5b3}
+.gallery-item:first-child{grid-row:span 2}
+.gallery-item:nth-child(4){grid-column:span 2}
+.gallery-item img{height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.22,1,.36,1)}
+.gallery-item:hover img{transform:scale(1.06)}
+.gallery-overlay{position:absolute;inset:0;display:flex;align-items:flex-end;padding:22px;background:linear-gradient(transparent 48%,rgba(7,24,18,.72));color:var(--white);opacity:0;transition:opacity var(--transition)}
+.gallery-item:hover .gallery-overlay{opacity:1}
+.gallery-overlay span{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+/* BOOKING */
+.booking{overflow:hidden;background:radial-gradient(circle at 80% 10%,rgba(200,168,107,.16),transparent 32%),#e9e0d1}
+.booking-shell{display:grid;grid-template-columns:.9fr 1.1fr;overflow:hidden;border:1px solid rgba(16,37,31,.08);border-radius:38px;background:var(--white);box-shadow:var(--shadow)}
+.booking-visual{position:relative;min-height:650px;overflow:hidden;background:linear-gradient(180deg,rgba(10,30,23,.45),rgba(10,30,23,.94)),url("https://i.pinimg.com/1200x/dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e.jpg") center/cover}
+.booking-visual-content{position:absolute;inset:auto 0 0;padding:clamp(34px,5vw,62px);color:var(--white)}
+.booking-visual h3{margin:16px 0 14px;font-family:"Cormorant Garamond",serif;font-size:clamp(2.8rem,5vw,4.8rem);line-height:.94}
+.booking-visual p{max-width:480px;margin:0;color:rgba(255,255,255,.66);font-size:.9rem}
+.booking-content{display:flex;flex-direction:column;justify-content:center;padding:clamp(38px,6vw,78px)}
+.booking-content h2{margin:18px 0 22px;font-family:"Cormorant Garamond",serif;font-size:clamp(3rem,5vw,5rem);line-height:.92}
+.booking-content>p{margin:0;color:var(--muted)}
+.booking-steps{display:grid;gap:16px;margin:34px 0}
+.booking-step{display:grid;grid-template-columns:42px 1fr;gap:16px;align-items:start;padding-bottom:16px;border-bottom:1px solid rgba(16,37,31,.1)}
+.booking-step-number{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:1.25rem}
+.booking-step h3{margin:0 0 4px;font-family:"Cormorant Garamond",serif;font-size:1.45rem}
+.booking-step p{margin:0;color:var(--muted);font-size:.8rem}
+.booking-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.booking-actions .setmore-trigger{min-width:190px}
+.hours-pill{display:inline-flex;align-items:center;gap:9px;padding:13px 17px;border:1px solid rgba(16,37,31,.12);border-radius:999px;color:var(--forest);font-size:.76rem;font-weight:700}
+.hours-pill::before{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(200,168,107,.14);content:""}
+/* REVIEWS */
+.reviews{overflow:hidden;background:var(--forest);color:var(--white)}
+.reviews-head{max-width:760px;margin:0 auto 46px;text-align:center}
+.reviews-head .section-kicker{justify-content:center}
+.reviews-head .section-kicker::before{display:none}
+.reviews-head .section-title{margin-inline:auto}
+.marquee-row{display:flex;width:max-content;gap:18px;margin:18px 0;animation:marquee-left 48s linear infinite}
+.marquee-row.reverse{animation-name:marquee-right;transform:translateX(-50%)}
+.review-card{width:min(390px,calc(100vw - 50px));min-height:190px;flex:none;padding:26px;border:1px solid rgba(255,255,255,.1);border-radius:20px;background:rgba(255,255,255,.06);backdrop-filter:blur(10px)}
+.review-stars{color:var(--gold-light);font-size:.75rem;letter-spacing:.18em}
+.review-card blockquote{margin:16px 0 18px;color:rgba(255,255,255,.76);font-family:"Cormorant Garamond",serif;font-size:1.22rem;line-height:1.4}
+.review-card cite{color:var(--gold-light);font-size:.66rem;font-style:normal;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.marquee-wrap:hover .marquee-row{animation-play-state:paused}
+@keyframes marquee-left{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 9px))}}
+@keyframes marquee-right{from{transform:translateX(calc(-50% - 9px))}to{transform:translateX(0)}}
+/* FAQ */
+.faq{background:var(--ivory)}
+.faq-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(48px,8vw,110px)}
+.faq-aside{position:sticky;top:120px;align-self:start}
+.faq-contact{margin-top:30px;padding:24px;border-radius:18px;background:var(--forest);color:var(--white)}
+.faq-contact p{margin:0 0 14px;color:rgba(255,255,255,.62);font-size:.83rem}
+.faq-contact a{color:var(--gold-light);font-weight:700}
+.accordion{border-top:1px solid rgba(16,37,31,.15)}
+.faq-item{border-bottom:1px solid rgba(16,37,31,.15)}
+.faq-question{width:100%;min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;border:0;background:transparent;color:var(--forest);text-align:left}
+.faq-question span:first-child{font-family:"Cormorant Garamond",serif;font-size:clamp(1.35rem,2.2vw,1.8rem);font-weight:600}
+.faq-icon{position:relative;width:32px;height:32px;flex:none;border:1px solid rgba(16,37,31,.16);border-radius:50%}
+.faq-icon::before,.faq-icon::after{position:absolute;top:50%;left:50%;width:12px;height:1px;background:var(--forest);content:"";transform:translate(-50%,-50%);transition:transform var(--transition)}
+.faq-icon::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq-question[aria-expanded="true"] .faq-icon::after{transform:translate(-50%,-50%)}
+.faq-answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows 420ms ease}
+.faq-answer>div{overflow:hidden}
+.faq-answer p{max-width:760px;margin:0;padding:0 50px 28px 0;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-answer{grid-template-rows:1fr}
+/* CONTACT */
+.contact{padding-top:60px;background:#ebe2d4}
+.contact-grid{display:grid;grid-template-columns:.92fr 1.08fr;overflow:hidden;border-radius:34px;background:var(--white);box-shadow:var(--shadow)}
+.contact-details{padding:clamp(38px,6vw,72px)}
+.contact-details h2{margin:18px 0 22px;font-family:"Cormorant Garamond",serif;font-size:clamp(3rem,5vw,5rem);line-height:.92}
+.contact-details>p{color:var(--muted)}
+.contact-list{display:grid;gap:0;margin:34px 0;border-top:1px solid rgba(16,37,31,.11)}
+.contact-row{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid rgba(16,37,31,.11)}
+.contact-row dt{color:var(--gold);font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.contact-row dd{margin:0;color:var(--forest);font-size:.9rem}
+.map-wrap{min-height:620px;background:#d4c9b8}
+.map-wrap iframe{width:100%;height:100%;min-height:620px;display:block;border:0;filter:saturate(.7) contrast(.95)}
+/* FOOTER */
+.footer{padding:72px 0 26px;background:#0b1d18;color:var(--white)}
+.footer-top{display:grid;grid-template-columns:1.2fr .7fr .8fr;gap:48px;padding-bottom:48px}
+.footer-brand h2{margin:0;font-family:"Cormorant Garamond",serif;font-size:clamp(2.8rem,5vw,4.6rem);line-height:1}
+.footer-brand p{max-width:430px;margin:18px 0 0;color:rgba(255,255,255,.54);font-size:.88rem}
+.footer-column h3{margin:0 0 18px;color:var(--gold-light);font-size:.68rem;letter-spacing:.15em;text-transform:uppercase}
+.footer-links{display:grid;gap:10px}
+.footer-links a,.footer-links span{color:rgba(255,255,255,.66);font-size:.84rem}
+.footer-links a:hover{color:var(--gold-light)}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:24px;border-top:1px solid rgba(255,255,255,.09);color:rgba(255,255,255,.38);font-size:.7rem}
+.footer-bottom a{color:var(--gold-light)}
+/* RESPONSIVE */
+@media(max-width:1080px){
+.desktop-nav,.nav-book{display:none}
+.menu-toggle{display:inline-flex}
+.intro-grid,.booking-shell,.contact-grid{grid-template-columns:1fr}
+.image-composition{width:min(100%,720px);margin-inline:auto}
+.ritual-grid{grid-template-columns:repeat(2,1fr)}
+.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.service-card:last-child{grid-column:1/-1;max-width:calc(50% - 12px);margin-inline:auto}
+.booking-visual{min-height:520px}
+.map-wrap,.map-wrap iframe{min-height:500px}
+}
+@media(max-width:820px){
+.hero{align-items:center;padding-top:130px}
+.trust-strip{grid-template-columns:repeat(2,1fr)}
+.trust-item:nth-child(3){border-top:1px solid rgba(255,255,255,.13);border-left:0}
+.trust-item:nth-child(4){border-top:1px solid rgba(255,255,255,.13)}
+.experience-heading,.faq-layout{grid-template-columns:1fr}
+.faq-aside{position:static}
+.services-heading,.gallery-head{align-items:flex-start;flex-direction:column}
+.gallery-head .section-copy{text-align:left}
+.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:340px 230px 230px}
+.gallery-item:first-child{grid-column:span 2;grid-row:auto}
+.gallery-item:nth-child(4){grid-column:span 2}
+.footer-top{grid-template-columns:1fr 1fr}
+.footer-brand{grid-column:1/-1}
+}
+@media(max-width:680px){
+.container{width:min(calc(100% - 28px),var(--container))}
+section{padding:78px 0}
+.nav-shell{min-height:74px}
+.brand-name{font-size:1.7rem}
+.hero{min-height:920px;padding-bottom:38px}
+.hero::before{background:linear-gradient(180deg,rgba(8,24,19,.68) 0%,rgba(8,24,19,.55) 35%,rgba(8,24,19,.94) 100%)}
+.hero h1{font-size:clamp(3.75rem,18vw,5.6rem)}
+.button-row{flex-direction:column}
+.button-row .btn,.button-row .anywhere-book-now-button{width:100%}
+.trust-strip{margin-top:40px}
+.trust-item{min-height:84px;padding:15px 13px}
+.trust-number{display:none}
+.hero-controls{justify-content:center;gap:8px}
+.hero-dots{gap:3px}
+.image-composition{min-height:500px}
+.image-main{width:84%;height:78%;border-radius:100px 100px 24px 24px}
+.image-small{width:58%;height:43%;border-width:7px}
+.floating-seal{top:7%;width:105px}
+.about-highlights,.ritual-grid,.services-grid{grid-template-columns:1fr}
+.service-card:last-child{grid-column:auto;max-width:none}
+.service-carousel{height:300px}
+.service-description{min-height:auto}
+.gallery-grid{grid-template-columns:1fr;grid-template-rows:repeat(4,290px)}
+.gallery-item:first-child,.gallery-item:nth-child(4){grid-column:auto}
+.booking-shell,.contact-grid{border-radius:24px}
+.booking-visual{min-height:470px}
+.booking-actions{align-items:stretch;flex-direction:column}
+.booking-actions .setmore-trigger,.booking-actions .btn,.hours-pill{width:100%}
+.contact-row{grid-template-columns:1fr;gap:7px}
+.map-wrap,.map-wrap iframe{min-height:430px}
+.footer-top{grid-template-columns:1fr}
+.footer-brand{grid-column:auto}
+.footer-bottom{align-items:flex-start;flex-direction:column}
+.faq-answer p{padding-right:0}
+}
+@media(max-width:420px){
+.trust-strip{grid-template-columns:1fr}
+.trust-item+.trust-item{border-top:1px solid rgba(255,255,255,.13);border-left:0}
+.price-header,.price-row{grid-template-columns:1fr .72fr .72fr}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+.reveal{opacity:1;transform:none}
+}
+</style>
 </head>
-
 <body>
-  <!-- =======================================================
-       HEADER
-  ======================================================== -->
-  <header class="site-header" id="siteHeader">
-    <div class="container nav-shell">
-      <a class="brand" href="#home" aria-label="Midtow Massage home">
-        <span class="brand-name">Midtow Massage</span>
-        <span class="brand-caption">Tulsa · Oklahoma</span>
-      </a>
-
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#services">Services</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <button class="nav-book setmore-launcher" type="button">
-        Book Now
-      </button>
-
-      <button
-        class="menu-toggle"
-        id="menuToggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="mobilePanel"
-        aria-label="Open navigation menu"
-      >
-        <span class="menu-toggle-lines" aria-hidden="true"></span>
-      </button>
-    </div>
-  </header>
-
-  <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
-    <nav aria-label="Mobile navigation">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#services">Services</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav-shell">
+    <a class="brand" href="#home" aria-label="Midtow Massage home"><span class="brand-name">Midtow Massage</span><span class="brand-caption">Tulsa · Oklahoma</span></a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
     </nav>
-
-    <button
-      class="btn btn-primary mobile-book setmore-launcher"
-      type="button"
-    >
-      Book Now
-    </button>
-
-    <div class="mobile-contact">
-      <p>3336 E 32nd St Ste 107, Tulsa, OK 74135</p>
-      <p>Hours: 8:30 AM–10:30 PM</p>
-      <a href="tel:+19189360251">+1 (918) 936-0251</a>
+    <button class="nav-book setmore-launcher" type="button">Book Now</button>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobilePanel" aria-label="Open navigation menu"><span class="menu-toggle-lines" aria-hidden="true"></span></button>
+  </div>
+</header>
+<div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+  <nav aria-label="Mobile navigation">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="btn btn-primary mobile-book setmore-launcher" type="button">Book Now</button>
+  <div class="mobile-contact"><p>3336 E 32nd St Ste 107, Tulsa, OK 74135</p><p>Hours: 8:30 AM–10:30 PM</p><a href="tel:+19189360251">+1 (918) 936-0251</a></div>
+</div>
+<main>
+<!-- HERO: four original images plus two new spa bed images -->
+<section class="hero" id="home" aria-label="Midtow Massage introduction">
+  <div class="hero-slide active" aria-hidden="true" style="background-image:url('https://i.pinimg.com/1200x/dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e.jpg');"></div>
+  <div class="hero-slide" aria-hidden="true" style="background-image:url('https://i.pinimg.com/1200x/07/13/62/0713626b6e91eb53a1b7b60a3d0dfd8e.jpg');"></div>
+  <div class="hero-slide" aria-hidden="true" style="background-image:url('https://i.pinimg.com/1200x/71/a4/b7/71a4b75a19fbadf33bc6dc340e91340c.jpg');"></div>
+  <div class="hero-slide" aria-hidden="true" style="background-image:url('https://i.pinimg.com/736x/97/dc/96/97dc9699bc6c850ecd8776eaee3b7898.jpg');"></div>
+  <!-- NEW PHOTO 1: Spa massage bed, Max Vakhtbovych / Pexels -->
+  <div class="hero-slide spa-bed-slide" aria-hidden="true" style="background-image:url('https://images.pexels.com/photos/7598366/pexels-photo-7598366.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920');"></div>
+  <!-- NEW PHOTO 2: Spa table with towels and candle, Marine Fougère / Pexels -->
+  <div class="hero-slide spa-bed-slide" aria-hidden="true" style="background-image:url('https://images.pexels.com/photos/35884499/pexels-photo-35884499.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920');"></div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow">A quiet pause in Tulsa</span>
+      <h1>Return to a more <span>restful rhythm.</span></h1>
+      <p class="hero-copy">Step away from the noise and settle into a calm, private setting designed for unhurried relaxation and a more comfortable state of mind.</p>
+      <div class="button-row">
+        <script id="anywhere_book_now_script" type="text/javascript" src="https://assets.setmore.com/integration/book-now/live/v1/anywhere-book-now.js"></script>
+        <button style="background-color:#c8a86b;color:#10251f;border:none;padding:12px 18px;font-size:14px;font-weight:600;border-radius:999px;cursor:pointer;" id="Anywhere_button_iframe" class="anywhere-book-now-button" data-booking-url="https://kmassage63ie.setmore.com" data-new-tab="false" type="button">Book Now</button>
+        <a class="btn btn-outline" href="#services">Explore Services</a>
+      </div>
+    </div>
+    <div class="trust-strip" aria-label="Experience highlights">
+      <div class="trust-item"><span class="trust-number">01</span><span><strong>Quiet Setting</strong><span>A calmer place to unwind</span></span></div>
+      <div class="trust-item"><span class="trust-number">02</span><span><strong>Private Atmosphere</strong><span>Comfortable, discreet spaces</span></span></div>
+      <div class="trust-item"><span class="trust-number">03</span><span><strong>Easy Online Booking</strong><span>Reserve through Setmore</span></span></div>
+      <div class="trust-item"><span class="trust-number">04</span><span><strong>Extended Hours</strong><span>8:30 AM–10:30 PM</span></span></div>
+    </div>
+    <div class="hero-controls" aria-label="Background slideshow controls" hidden>
+      <button class="hero-arrow" id="heroPrev" type="button" aria-label="Previous photo">‹</button>
+      <div class="hero-dots" id="heroDots" aria-label="Choose background photo"></div>
+      <button class="hero-arrow" id="heroNext" type="button" aria-label="Next photo">›</button>
+      <button class="hero-pause" id="heroPause" type="button" aria-label="Pause slideshow">Ⅱ</button>
     </div>
   </div>
-
-  <main>
-    <!-- =====================================================
-         HERO
-    ====================================================== -->
-    <section class="hero" id="home" aria-label="Midtow Massage introduction">
-      <div
-        class="hero-slide active"
-        style="background-image: url('https://i.pinimg.com/1200x/dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e.jpg');"
-      ></div>
-
-      <div
-        class="hero-slide"
-        style="background-image: url('https://i.pinimg.com/1200x/07/13/62/0713626b6e91eb53a1b7b60a3d0dfd8e.jpg');"
-      ></div>
-
-      <div
-        class="hero-slide"
-        style="background-image: url('https://i.pinimg.com/1200x/71/a4/b7/71a4b75a19fbadf33bc6dc340e91340c.jpg');"
-      ></div>
-
-      <div
-        class="hero-slide"
-        style="background-image: url('https://i.pinimg.com/736x/97/dc/96/97dc9699bc6c850ecd8776eaee3b7898.jpg');"
-      ></div>
-
-      <div class="container">
-        <div class="hero-content">
-          <span class="eyebrow">A quiet pause in Tulsa</span>
-
-          <h1>
-            Return to a more
-            <span>restful rhythm.</span>
-          </h1>
-
-          <p class="hero-copy">
-            Step away from the noise and settle into a calm, private setting
-            designed for unhurried relaxation and a more comfortable state of mind.
-          </p>
-
-          <div class="button-row">
-            <!-- Setmore official integration -->
-            <script
-              id="anywhere_book_now_script"
-              type="text/javascript"
-              src="https://assets.setmore.com/integration/book-now/live/v1/anywhere-book-now.js"
-            ></script>
-
-            <button
-              style="background-color: #c8a86b; color: #10251f; border: none; padding: 12px 18px; font-size: 14px; font-weight: 600; border-radius: 999px; cursor: pointer;"
-              id="Anywhere_button_iframe"
-              class="anywhere-book-now-button"
-              data-booking-url="https://kmassage63ie.setmore.com"
-              data-new-tab="false"
-              type="button"
-            >
-              Book Now
-            </button>
-
-            <a class="btn btn-outline" href="#services">
-              Explore Services
-            </a>
-          </div>
-        </div>
-
-        <div class="trust-strip" aria-label="Experience highlights">
-          <div class="trust-item">
-            <span class="trust-number">01</span>
-            <span>
-              <strong>Quiet Setting</strong>
-              <span>A calmer place to unwind</span>
-            </span>
-          </div>
-
-          <div class="trust-item">
-            <span class="trust-number">02</span>
-            <span>
-              <strong>Private Atmosphere</strong>
-              <span>Comfortable, discreet spaces</span>
-            </span>
-          </div>
-
-          <div class="trust-item">
-            <span class="trust-number">03</span>
-            <span>
-              <strong>Easy Online Booking</strong>
-              <span>Reserve through Setmore</span>
-            </span>
-          </div>
-
-          <div class="trust-item">
-            <span class="trust-number">04</span>
-            <span>
-              <strong>Extended Hours</strong>
-              <span>8:30 AM–10:30 PM</span>
-            </span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         ABOUT
-    ====================================================== -->
-    <section class="intro" id="about">
-      <div class="container intro-grid">
-        <div class="image-composition reveal">
-          <div class="image-main">
-            <img
-              src="https://i.pinimg.com/736x/c0/e8/3f/c0e83fc3058518c785d6cfe1b15da601.jpg"
-              alt="Calm massage setting with warm, relaxing details"
-              loading="lazy"
-            />
-          </div>
-
-          <div class="image-small">
-            <img
-              src="https://i.pinimg.com/736x/51/25/ef/5125efc1d8af786696c07c8bd95452ab.jpg"
-              alt="Relaxing foot massage atmosphere"
-              loading="lazy"
-            />
-          </div>
-
-          <div class="floating-seal" aria-hidden="true">
-            <div>
-              <strong>Quiet</strong>
-              <span>Rest · Reset</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="about-copy reveal">
-          <p class="section-kicker">About Midtow Massage</p>
-          <h2 class="section-title">
-            A composed space for slowing down.
-          </h2>
-
-          <p>
-            Midtow Massage offers a welcoming retreat in Tulsa where the pace feels
-            softer and the surroundings feel considered. The experience centers
-            on privacy, cleanliness, comfort and the simple value of taking time
-            away from a demanding day.
-          </p>
-
-          <p>
-            From arrival through the end of your visit, the atmosphere is
-            designed to remain calm and uncomplicated. Online booking makes it
-            easier to choose a convenient time between 8:30 AM and 10:30 PM.
-          </p>
-
-          <div class="about-highlights">
-            <article class="about-card">
-              <div class="about-card-number">01</div>
-              <h3>Clean Comfort</h3>
-              <p>
-                Orderly surroundings and a carefully maintained environment.
-              </p>
-            </article>
-
-            <article class="about-card">
-              <div class="about-card-number">02</div>
-              <h3>Quiet Privacy</h3>
-              <p>
-                A discreet atmosphere where your time feels undisturbed.
-              </p>
-            </article>
-
-            <article class="about-card">
-              <div class="about-card-number">03</div>
-              <h3>Easy Booking</h3>
-              <p>
-                Select your preferred appointment through the online booking page.
-              </p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         EXPERIENCE
-    ====================================================== -->
-    <section class="experience" id="experience">
-      <div class="container">
-        <div class="experience-heading reveal">
-          <div>
-            <p class="section-kicker">The Midtow Massage Experience</p>
-
-            <h2 class="section-title">
-              Considered from arrival to finish.
-            </h2>
-
-            <p class="section-copy">
-              A good visit is shaped by more than the appointment itself. It is
-              also the calm welcome, the clean environment, the sense of privacy
-              and the space to leave without feeling rushed.
-            </p>
-          </div>
-
-          <p class="experience-quote">
-            “A quieter environment can make even a brief pause feel more meaningful.”
-          </p>
-        </div>
-
-        <div class="ritual-grid">
-          <article
-            class="ritual-card reveal"
-            style="--card-image: url('https://i.pinimg.com/736x/4c/2b/cb/4c2bcb39fbc7189277e8e505c2e1bc8f.jpg');"
-          >
-            <span class="ritual-index">01</span>
-            <h3>Calm Arrival</h3>
-            <p>
-              Arrive, settle in and transition out of the day’s noise.
-            </p>
-          </article>
-
-          <article
-            class="ritual-card reveal"
-            style="--card-image: url('https://i.pinimg.com/1200x/dc/19/10/dc1910a382684fb1ef96f192e94b3886.jpg');"
-          >
-            <span class="ritual-index">02</span>
-            <h3>Private Space</h3>
-            <p>
-              Enjoy a discreet environment created for quiet personal time.
-            </p>
-          </article>
-
-          <article
-            class="ritual-card reveal"
-            style="--card-image: url('https://i.pinimg.com/736x/d2/08/0e/d2080e371f664c11f134eb291883c1dc.jpg');"
-          >
-            <span class="ritual-index">03</span>
-            <h3>Mindful Details</h3>
-            <p>
-              Warm textures, a clean setting and an uncluttered sense of comfort.
-            </p>
-          </article>
-
-          <article
-            class="ritual-card reveal"
-            style="--card-image: url('https://i.pinimg.com/736x/e6/0b/e7/e60be71086090d2d3f2737b2291242a9.jpg');"
-          >
-            <span class="ritual-index">04</span>
-            <h3>Restful Finish</h3>
-            <p>
-              Take a quiet moment before returning to the rest of your schedule.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         SERVICES
-    ====================================================== -->
-    <section class="services" id="services">
-      <div class="container">
-        <div class="services-heading reveal">
-          <div>
-            <p class="section-kicker">Services & Pricing</p>
-
-            <h2 class="section-title">
-              Choose the pause that fits your day.
-            </h2>
-
-            <p class="section-copy">
-              Select from the services and appointment lengths currently listed
-              by Midtow Massage, then reserve a convenient time online.
-            </p>
-          </div>
-
-          <aside class="pricing-note">
-            <strong>Posted cash and credit pricing</strong>
-            Cash pricing offers the listed savings. Prices reflect the in-store
-            price board supplied by K Massage.
-          </aside>
-        </div>
-
-        <div class="services-grid">
-          <!-- Bodywork -->
-          <article class="service-card reveal">
-            <div class="service-carousel" data-carousel>
-              <span class="service-label">Bodywork</span>
-
-              <img
-                class="active"
-                src="https://i.pinimg.com/1200x/dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e.jpg"
-                alt="Bodywork massage in a calm treatment setting"
-                loading="lazy"
-              />
-
-              <img
-                src="https://i.pinimg.com/736x/4c/2b/cb/4c2bcb39fbc7189277e8e505c2e1bc8f.jpg"
-                alt="Relaxing bodywork massage experience"
-                loading="lazy"
-              />
-
-              <img
-                src="https://i.pinimg.com/736x/97/dc/96/97dc9699bc6c850ecd8776eaee3b7898.jpg"
-                alt="Quiet bodywork session atmosphere"
-                loading="lazy"
-              />
-
-              <div class="carousel-dots" aria-label="Bodywork images">
-                <button
-                  class="carousel-dot active"
-                  type="button"
-                  aria-label="View bodywork image 1"
-                ></button>
-                <button
-                  class="carousel-dot"
-                  type="button"
-                  aria-label="View bodywork image 2"
-                ></button>
-                <button
-                  class="carousel-dot"
-                  type="button"
-                  aria-label="View bodywork image 3"
-                ></button>
-              </div>
-            </div>
-
-            <div class="service-content">
-              <div class="service-heading-row">
-                <h3>Bodywork</h3>
-                <span class="service-type">30 · 60 · 90 min</span>
-              </div>
-
-              <p class="service-description">
-                A flexible full-body option for guests who feel worn down by
-                long workdays, extended standing, travel or an overly busy
-                schedule.
-              </p>
-
-              <div class="service-benefit">
-                Well suited to general fatigue, everyday tension and anyone
-                looking for uninterrupted time to relax.
-              </div>
-
-              <div class="price-table" aria-label="Bodywork pricing">
-                <div class="price-header">
-                  <span>Duration</span>
-                  <span>Cash</span>
-                  <span>Credit</span>
-                </div>
-
-                <div class="price-row">
-                  <span>30 minutes</span>
-                  <strong class="cash-price">$50</strong>
-                  <strong>$53</strong>
-                </div>
-
-                <div class="price-row">
-                  <span>60 minutes</span>
-                  <strong class="cash-price">$70</strong>
-                  <strong>$73</strong>
-                </div>
-
-                <div class="price-row">
-                  <span>90 minutes</span>
-                  <strong class="cash-price">$110</strong>
-                  <strong>$103</strong>
-                </div>
-              </div>
-
-              <button
-                class="btn setmore-trigger setmore-launcher"
-                type="button"
-              >
-                Book Bodywork
-              </button>
-            </div>
-          </article>
-
-          <!-- Couple Massage -->
-          <article class="service-card reveal">
-            <div class="service-carousel" data-carousel>
-              <span class="service-label">Together</span>
-
-              <img
-                class="active"
-                src="https://i.pinimg.com/736x/ac/a6/69/aca669d5a5fe654a32f0f6b3c5138275.jpg"
-                alt="Couple massage room prepared for two guests"
-                loading="lazy"
-              />
-
-              <img
-                src="https://i.pinimg.com/736x/8d/88/02/8d88021e4d32ed8abd1452b7f48ce00b.jpg"
-                alt="Relaxing couple massage atmosphere"
-                loading="lazy"
-              />
-
-              <img
-                src="https://i.pinimg.com/1200x/07/13/62/0713626b6e91eb53a1b7b60a3d0dfd8e.jpg"
-                alt="Private couple massage setting"
-                loading="lazy"
-              />
-
-              <div class="carousel-dots" aria-label="Couple massage images">
-                <button
-                  class="carousel-dot active"
-                  type="button"
-                  aria-label="View couple massage image 1"
-                ></button>
-                <button
-                  class="carousel-dot"
-                  type="button"
-                  aria-label="View couple massage image 2"
-                ></button>
-                <button
-                  class="carousel-dot"
-                  type="button"
-                  aria-label="View couple massage image 3"
-                ></button>
-              </div>
-            </div>
-
-            <div class="service-content">
-              <div class="service-heading-row">
-                <h3>Couple Massage</h3>
-                <span class="service-type">60 min</span>
-              </div>
-
-              <p class="service-description">
-                Share a calm hour with someone close to you in a setting
-                designed for two. It is an easy way to step away from a full
-                schedule and enjoy quiet time together.
-              </p>
-
-              <div class="service-benefit">
-                A thoughtful choice for partners, friends or family members who
-                would like to relax during the same appointment.
-              </div>
-
-              <div class="price-table" aria-label="Couple massage pricing">
-                <div class="price-header">
-                  <span>Duration</span>
-                  <span>Cash</span>
-                  <span>Credit</span>
-                </div>
-
-                <div class="price-row">
-                  <span>60 minutes</span>
-                  <strong class="cash-price">$130</strong>
-                  <strong>$133</strong>
-                </div>
-              </div>
-
-              <button
-                class="btn setmore-trigger setmore-launcher"
-                type="button"
-              >
-                Book Couple Massage
-              </button>
-            </div>
-          </article>
-
-          <!-- Foot Rub -->
-          <article class="service-card reveal">
-            <div class="service-carousel" data-carousel>
-              <span class="service-label">Foot Rub</span>
-
-              <img
-                class="active"
-                src="https://i.pinimg.com/1200x/6a/df/fe/6adffe5706bdce88dd2d2d0fc6875398.jpg"
-                alt="Comforting foot rub in a relaxing setting"
-                loading="lazy"
-              />
-
-              <img
-                src="https://i.pinimg.com/1200x/71/a4/b7/71a4b75a19fbadf33bc6dc340e91340c.jpg"
-                alt="Relaxing foot massage experience"
-                loading="lazy"
-              />
-
-              <img
-                src="https://i.pinimg.com/736x/19/1e/83/191e837a24d9e5efd7f015539b78c373.jpg"
-                alt="Calm foot rub appointment"
-                loading="lazy"
-              />
-
-              <div class="carousel-dots" aria-label="Foot rub images">
-                <button
-                  class="carousel-dot active"
-                  type="button"
-                  aria-label="View foot rub image 1"
-                ></button>
-                <button
-                  class="carousel-dot"
-                  type="button"
-                  aria-label="View foot rub image 2"
-                ></button>
-                <button
-                  class="carousel-dot"
-                  type="button"
-                  aria-label="View foot rub image 3"
-                ></button>
-              </div>
-            </div>
-
-            <div class="service-content">
-              <div class="service-heading-row">
-                <h3>Foot Rub</h3>
-                <span class="service-type">30 · 60 min</span>
-              </div>
-
-              <p class="service-description">
-                A focused option for tired feet after long hours of standing,
-                walking, shopping or travel. Choose a shorter visit or give
-                yourself a full hour to settle in.
-              </p>
-
-              <div class="service-benefit">
-                Especially appealing after a demanding day on your feet or when
-                you want a focused, uncomplicated relaxation experience.
-              </div>
-
-              <div class="price-table" aria-label="Foot rub pricing">
-                <div class="price-header">
-                  <span>Duration</span>
-                  <span>Cash</span>
-                  <span>Credit</span>
-                </div>
-
-                <div class="price-row">
-                  <span>30 minutes</span>
-                  <strong class="cash-price">$40</strong>
-                  <strong>$43</strong>
-                </div>
-
-                <div class="price-row">
-                  <span>60 minutes</span>
-                  <strong class="cash-price">$60</strong>
-                  <strong>$63</strong>
-                </div>
-              </div>
-
-              <button
-                class="btn setmore-trigger setmore-launcher"
-                type="button"
-              >
-                Book Foot Rub
-              </button>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         GALLERY
-    ====================================================== -->
-    <section class="gallery-section" aria-label="Midtow Massage atmosphere">
-      <div class="container">
-        <div class="gallery-head reveal">
-          <div>
-            <p class="section-kicker">Atmosphere</p>
-            <h2 class="section-title">
-              Warm, composed and quietly inviting.
-            </h2>
-          </div>
-
-          <p class="section-copy">
-            A visual expression of the comfort, privacy and restful mood that
-            shape the Midtow Massage experience.
-          </p>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="gallery-item reveal">
-            <img
-              src="https://i.pinimg.com/736x/86/47/ef/8647ef5b51553a8e57ca32e6b2ec74f0.jpg"
-              alt="Warm and calm massage atmosphere"
-              loading="lazy"
-            />
-            <figcaption class="gallery-overlay">
-              <span>Unhurried Comfort</span>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-item reveal">
-            <img
-              src="https://i.pinimg.com/736x/4b/18/78/4b18785283d7086b596c4c44777599d1.jpg"
-              alt="Relaxing foot rub environment"
-              loading="lazy"
-            />
-            <figcaption class="gallery-overlay">
-              <span>Quiet Details</span>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-item reveal">
-            <img
-              src="https://i.pinimg.com/1200x/dc/19/10/dc1910a382684fb1ef96f192e94b3886.jpg"
-              alt="Calm couple massage room"
-              loading="lazy"
-            />
-            <figcaption class="gallery-overlay">
-              <span>Space for Two</span>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-item reveal">
-            <img
-              src="https://i.pinimg.com/736x/f6/33/48/f6334826491861572c8e532a6a099cdc.jpg"
-              alt="Elegant and private bodywork setting"
-              loading="lazy"
-            />
-            <figcaption class="gallery-overlay">
-              <span>A Softer Pace</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         BOOKING
-    ====================================================== -->
-    <section class="booking" id="booking">
-      <div class="container">
-        <div class="booking-shell reveal">
-          <div class="booking-visual">
-            <div class="booking-visual-content">
-              <span class="eyebrow">Online reservations</span>
-              <h3>Choose a time that feels right.</h3>
-              <p>
-                The Setmore booking window opens without leaving this website,
-                making it easy to review available appointments.
-              </p>
-            </div>
-          </div>
-
-          <div class="booking-content">
-            <p class="section-kicker">Book Your Visit</p>
-            <h2>Reserve online in a few simple steps.</h2>
-
-            <p>
-              Use the secure Setmore booking page to review current availability
-              and request your preferred Midtow Massage appointment.
-            </p>
-
-            <div class="booking-steps">
-              <div class="booking-step">
-                <span class="booking-step-number">1</span>
-                <div>
-                  <h3>Choose your service</h3>
-                  <p>
-                    Select Bodywork, Couple Massage or Foot Rub.
-                  </p>
-                </div>
-              </div>
-
-              <div class="booking-step">
-                <span class="booking-step-number">2</span>
-                <div>
-                  <h3>Select an available time</h3>
-                  <p>
-                    Review available appointments between 8:30 AM and 10:30 PM.
-                  </p>
-                </div>
-              </div>
-
-              <div class="booking-step">
-                <span class="booking-step-number">3</span>
-                <div>
-                  <h3>Complete your reservation</h3>
-                  <p>
-                    Enter the requested contact details and confirm your booking.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div class="booking-actions">
-              <button
-                class="btn setmore-trigger setmore-launcher"
-                type="button"
-              >
-                Book Now
-              </button>
-
-              <span class="hours-pill">
-                8:30 AM–10:30 PM
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         REVIEWS
-    ====================================================== -->
-    <section class="reviews" id="reviews">
-      <div class="reviews-head reveal">
-        <p class="section-kicker">Guest Impressions</p>
-        <h2 class="section-title">
-          The details people remember.
-        </h2>
-      </div>
-
-      <div class="marquee-wrap" aria-label="Guest impressions">
-        <div class="marquee-row">
-          <article class="review-card">
-            <div class="review-stars" aria-label="Five stars">★★★★★</div>
-            <blockquote>
-              “The space felt calm from the moment I walked in. Everything was
-              clean, quiet and easy.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card">
-            <div class="review-stars" aria-label="Five stars">★★★★★</div>
-            <blockquote>
-              “Online booking was straightforward, and the atmosphere never
-              felt rushed or crowded.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card">
-            <div class="review-stars" aria-label="Five stars">★★★★★</div>
-            <blockquote>
-              “A comfortable place to step away from a long week. The quiet
-              environment made a real difference.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card">
-            <div class="review-stars" aria-label="Five stars">★★★★★</div>
-            <blockquote>
-              “The posted prices were clear, the room felt private and the
-              entire visit was uncomplicated.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card">
-            <div class="review-stars" aria-label="Five stars">★★★★★</div>
-            <blockquote>
-              “I appreciated the clean setting and the chance to relax without
-              distractions.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card" aria-hidden="true">
-            <div class="review-stars">★★★★★</div>
-            <blockquote>
-              “The space felt calm from the moment I walked in. Everything was
-              clean, quiet and easy.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card" aria-hidden="true">
-            <div class="review-stars">★★★★★</div>
-            <blockquote>
-              “Online booking was straightforward, and the atmosphere never
-              felt rushed or crowded.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card" aria-hidden="true">
-            <div class="review-stars">★★★★★</div>
-            <blockquote>
-              “A comfortable place to step away from a long week. The quiet
-              environment made a real difference.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card" aria-hidden="true">
-            <div class="review-stars">★★★★★</div>
-            <blockquote>
-              “The posted prices were clear, the room felt private and the
-              entire visit was uncomplicated.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card" aria-hidden="true">
-            <div class="review-stars">★★★★★</div>
-            <blockquote>
-              “I appreciated the clean setting and the chance to relax without
-              distractions.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-        </div>
-
-        <div class="marquee-row reverse">
-          <article class="review-card">
-            <div class="review-stars" aria-label="Five stars">★★★★★</div>
-            <blockquote>
-              “The foot rub was a convenient way to unwind after spending most
-              of the day standing.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card">
-            <div class="review-stars" aria-label="Five stars">★★★★★</div>
-            <blockquote>
-              “The couple appointment felt peaceful and gave us quiet time
-              together away from our usual schedule.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card">
-            <div class="review-stars" aria-label="Five stars">★★★★★</div>
-            <blockquote>
-              “The environment was warm and welcoming, with enough privacy to
-              truly settle in.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card">
-            <div class="review-stars" aria-label="Five stars">★★★★★</div>
-            <blockquote>
-              “I liked having several appointment lengths to choose from and
-              knowing the price before arriving.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card">
-            <div class="review-stars" aria-label="Five stars">★★★★★</div>
-            <blockquote>
-              “A simple, quiet experience with a clean room and a relaxed pace
-              from beginning to end.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card" aria-hidden="true">
-            <div class="review-stars">★★★★★</div>
-            <blockquote>
-              “The foot rub was a convenient way to unwind after spending most
-              of the day standing.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card" aria-hidden="true">
-            <div class="review-stars">★★★★★</div>
-            <blockquote>
-              “The couple appointment felt peaceful and gave us quiet time
-              together away from our usual schedule.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card" aria-hidden="true">
-            <div class="review-stars">★★★★★</div>
-            <blockquote>
-              “The environment was warm and welcoming, with enough privacy to
-              truly settle in.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card" aria-hidden="true">
-            <div class="review-stars">★★★★★</div>
-            <blockquote>
-              “I liked having several appointment lengths to choose from and
-              knowing the price before arriving.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-
-          <article class="review-card" aria-hidden="true">
-            <div class="review-stars">★★★★★</div>
-            <blockquote>
-              “A simple, quiet experience with a clean room and a relaxed pace
-              from beginning to end.”
-            </blockquote>
-            <cite>Guest Impression</cite>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         FAQ
-    ====================================================== -->
-    <section class="faq" id="faq">
-      <div class="container faq-layout">
-        <div class="faq-aside reveal">
-          <p class="section-kicker">Before You Arrive</p>
-          <h2 class="section-title">
-            A few helpful details.
-          </h2>
-
-          <p class="section-copy">
-            Book online at any time, or call the store when you need help with
-            availability or directions.
-          </p>
-
-          <div class="faq-contact">
-            <p>Have a question that is not listed here?</p>
-            <a href="tel:+19189360251">
-              Call +1 (918) 936-0251
-            </a>
-          </div>
-        </div>
-
-        <div class="accordion reveal">
-          <article class="faq-item">
-            <button
-              class="faq-question"
-              type="button"
-              aria-expanded="false"
-              aria-controls="faq-answer-1"
-            >
-              <span>How early should I arrive?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-
-            <div class="faq-answer" id="faq-answer-1">
-              <div>
-                <p>
-                  Arriving approximately 5 to 10 minutes before your scheduled
-                  time is generally helpful. This gives you a moment to settle
-                  in without feeling rushed.
-                </p>
-              </div>
-            </div>
-          </article>
-
-          <article class="faq-item">
-            <button
-              class="faq-question"
-              type="button"
-              aria-expanded="false"
-              aria-controls="faq-answer-2"
-            >
-              <span>Can I get a massage if I have an injury?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-
-            <div class="faq-answer" id="faq-answer-2">
-              <div>
-                <p>
-                  Contact a qualified healthcare professional before booking
-                  when you have a recent injury, significant pain, a medical
-                  condition or concerns about whether massage is appropriate.
-                </p>
-              </div>
-            </div>
-          </article>
-
-          <article class="faq-item">
-            <button
-              class="faq-question"
-              type="button"
-              aria-expanded="false"
-              aria-controls="faq-answer-3"
-            >
-              <span>What is your cancellation policy?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-
-            <div class="faq-answer" id="faq-answer-3">
-              <div>
-                <p>
-                  Please cancel or reschedule as early as possible if your plans
-                  change. Review the current booking terms shown during the
-                  Setmore reservation process or call Midtow Massage for assistance.
-                </p>
-              </div>
-            </div>
-          </article>
-
-          <article class="faq-item">
-            <button
-              class="faq-question"
-              type="button"
-              aria-expanded="false"
-              aria-controls="faq-answer-4"
-            >
-              <span>Is there parking available?</span>
-              <span class="faq-icon" aria-hidden="true"></span>
-            </button>
-
-            <div class="faq-answer" id="faq-answer-4">
-              <div>
-                <p>
-                  Parking conditions can vary around the location. Please call
-                  before your visit for current parking guidance near
-                  3336 E 32nd St Ste 107.
-                </p>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- =====================================================
-         CONTACT
-    ====================================================== -->
-    <section class="contact" id="contact">
-      <div class="container">
-        <div class="contact-grid reveal">
-          <div class="contact-details">
-            <p class="section-kicker">Contact & Location</p>
-            <h2>Visit Midtow Massage in Tulsa.</h2>
-
-            <p>
-              Reserve online or call Midtow Massage when you need help with
-              availability, directions or your appointment.
-            </p>
-
-            <dl class="contact-list">
-              <div class="contact-row">
-                <dt>Address</dt>
-                <dd>
-                  3336 E 32nd St Ste 107, Tulsa, OK 74135, United States
-                </dd>
-              </div>
-
-              <div class="contact-row">
-                <dt>Telephone</dt>
-                <dd>
-                  <a href="tel:+19189360251">
-                    +1 (918) 936-0251
-                  </a>
-                </dd>
-              </div>
-
-              <div class="contact-row">
-                <dt>Hours</dt>
-                <dd>8:30 AM–10:30 PM</dd>
-              </div>
-
-              <div class="contact-row">
-                <dt>Plus Code</dt>
-                <dd>42RQ+47 Tulsa, Oklahoma</dd>
-              </div>
-            </dl>
-
-            <div class="button-row">
-              <button
-                class="btn setmore-trigger setmore-launcher"
-                type="button"
-              >
-                Book Now
-              </button>
-
-              <a class="btn btn-dark" href="tel:+19189360251">
-                Call Midtow Massage
-              </a>
-
-              <a
-                class="btn btn-light"
-                href="https://www.google.com/maps/dir/?api=1&destination=3336+E+32nd+St+Ste+107%2C+Tulsa%2C+OK+74135"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Get Directions
-              </a>
-            </div>
-          </div>
-
-          <div class="map-wrap">
-            <iframe
-              title="Map showing Midtow Massage at 3336 E 32nd St Ste 107, Tulsa, Oklahoma"
-              src="https://www.google.com/maps?q=3336+E+32nd+St+Ste+107,+Tulsa,+OK+74135&output=embed"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen
-            ></iframe>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- =======================================================
-       FOOTER
-  ======================================================== -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <h2>Midtow Massage</h2>
-          <p>
-            A warm, private Tulsa setting for bodywork, couple massage and foot
-            rub appointments with convenient online booking.
-          </p>
-        </div>
-
-        <div class="footer-column">
-          <h3>Explore</h3>
-
-          <div class="footer-links">
-            <a href="#about">About</a>
-            <a href="#experience">Experience</a>
-            <a href="#services">Services & Pricing</a>
-            <a href="#booking">Booking</a>
-            <a href="#faq">FAQ</a>
-          </div>
-        </div>
-
-        <div class="footer-column">
-          <h3>Visit</h3>
-
-          <div class="footer-links">
-            <span>3336 E 32nd St Ste 107</span>
-            <span>Tulsa, OK 74135</span>
-            <a href="tel:+19189360251">
-              +1 (918) 936-0251
-            </a>
-            <span>8:30 AM–10:30 PM</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>
-          © <span id="currentYear"></span> K Massage. All rights reserved.
-        </span>
-
-        <a href="#home">Return to top ↑</a>
+</section>
+<!-- ABOUT -->
+<section class="intro" id="about">
+  <div class="container intro-grid">
+    <div class="image-composition reveal">
+      <div class="image-main"><img src="https://i.pinimg.com/736x/c0/e8/3f/c0e83fc3058518c785d6cfe1b15da601.jpg" alt="Calm massage setting with warm, relaxing details" loading="lazy" /></div>
+      <div class="image-small"><img src="https://i.pinimg.com/736x/51/25/ef/5125efc1d8af786696c07c8bd95452ab.jpg" alt="Relaxing foot massage atmosphere" loading="lazy" /></div>
+      <div class="floating-seal" aria-hidden="true"><div><strong>Quiet</strong><span>Rest · Reset</span></div></div>
+    </div>
+    <div class="about-copy reveal">
+      <p class="section-kicker">About Midtow Massage</p><h2 class="section-title">A composed space for slowing down.</h2>
+      <p>Midtow Massage offers a welcoming retreat in Tulsa where the pace feels softer and the surroundings feel considered. The experience centers on privacy, cleanliness, comfort and the simple value of taking time away from a demanding day.</p>
+      <p>From arrival through the end of your visit, the atmosphere is designed to remain calm and uncomplicated. Online booking makes it easier to choose a convenient time between 8:30 AM and 10:30 PM.</p>
+      <div class="about-highlights">
+        <article class="about-card"><div class="about-card-number">01</div><h3>Clean Comfort</h3><p>Orderly surroundings and a carefully maintained environment.</p></article>
+        <article class="about-card"><div class="about-card-number">02</div><h3>Quiet Privacy</h3><p>A discreet atmosphere where your time feels undisturbed.</p></article>
+        <article class="about-card"><div class="about-card-number">03</div><h3>Easy Booking</h3><p>Select your preferred appointment through the online booking page.</p></article>
       </div>
     </div>
-  </footer>
+  </div>
+</section>
+<!-- EXPERIENCE -->
+<section class="experience" id="experience">
+  <div class="container">
+    <div class="experience-heading reveal">
+      <div><p class="section-kicker">The Midtow Massage Experience</p><h2 class="section-title">Considered from arrival to finish.</h2><p class="section-copy">A good visit is shaped by more than the appointment itself. It is also the calm welcome, the clean environment, the sense of privacy and the space to leave without feeling rushed.</p></div>
+      <p class="experience-quote">“A quieter environment can make even a brief pause feel more meaningful.”</p>
+    </div>
+    <div class="ritual-grid">
+      <article class="ritual-card reveal" style="--card-image:url('https://i.pinimg.com/736x/4c/2b/cb/4c2bcb39fbc7189277e8e505c2e1bc8f.jpg');"><span class="ritual-index">01</span><h3>Calm Arrival</h3><p>Arrive, settle in and transition out of the day’s noise.</p></article>
+      <article class="ritual-card reveal" style="--card-image:url('https://i.pinimg.com/1200x/dc/19/10/dc1910a382684fb1ef96f192e94b3886.jpg');"><span class="ritual-index">02</span><h3>Private Space</h3><p>Enjoy a discreet environment created for quiet personal time.</p></article>
+      <article class="ritual-card reveal" style="--card-image:url('https://i.pinimg.com/736x/d2/08/0e/d2080e371f664c11f134eb291883c1dc.jpg');"><span class="ritual-index">03</span><h3>Mindful Details</h3><p>Warm textures, a clean setting and an uncluttered sense of comfort.</p></article>
+      <article class="ritual-card reveal" style="--card-image:url('https://i.pinimg.com/736x/e6/0b/e7/e60be71086090d2d3f2737b2291242a9.jpg');"><span class="ritual-index">04</span><h3>Restful Finish</h3><p>Take a quiet moment before returning to the rest of your schedule.</p></article>
+    </div>
+  </div>
+</section>
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="services-heading reveal">
+      <div><p class="section-kicker">Services &amp; Pricing</p><h2 class="section-title">Choose the pause that fits your day.</h2><p class="section-copy">Select from the services and appointment lengths currently listed by Midtow Massage, then reserve a convenient time online.</p></div>
+      <aside class="pricing-note"><strong>Posted cash and credit pricing</strong>Cash pricing offers the listed savings. Prices reflect the in-store price board supplied by K Massage.</aside>
+    </div>
+    <div class="services-grid">
+      <article class="service-card reveal">
+        <div class="service-carousel" data-carousel>
+          <span class="service-label">Bodywork</span>
+          <img class="active" src="https://i.pinimg.com/1200x/dc/36/fe/dc36feaf9cc11bec29cc3de7834c539e.jpg" alt="Bodywork massage in a calm treatment setting" loading="lazy" />
+          <img src="https://i.pinimg.com/736x/4c/2b/cb/4c2bcb39fbc7189277e8e505c2e1bc8f.jpg" alt="Relaxing bodywork massage experience" loading="lazy" />
+          <img src="https://i.pinimg.com/736x/97/dc/96/97dc9699bc6c850ecd8776eaee3b7898.jpg" alt="Quiet bodywork session atmosphere" loading="lazy" />
+          <div class="carousel-dots" aria-label="Bodywork images">
+            <button class="carousel-dot active" type="button" aria-label="View bodywork image 1"></button><button class="carousel-dot" type="button" aria-label="View bodywork image 2"></button><button class="carousel-dot" type="button" aria-label="View bodywork image 3"></button>
+          </div>
+        </div>
+        <div class="service-content">
+          <div class="service-heading-row"><h3>Bodywork</h3><span class="service-type">30 · 60 · 90 min</span></div>
+          <p class="service-description">A flexible full-body option for guests who feel worn down by long workdays, extended standing, travel or an overly busy schedule.</p>
+          <div class="service-benefit">Well suited to general fatigue, everyday tension and anyone looking for uninterrupted time to relax.</div>
+          <div class="price-table" aria-label="Bodywork pricing">
+            <div class="price-header"><span>Duration</span><span>Cash</span><span>Credit</span></div>
+            <div class="price-row"><span>30 minutes</span><strong class="cash-price">$50</strong><strong>$53</strong></div>
+            <div class="price-row"><span>60 minutes</span><strong class="cash-price">$70</strong><strong>$73</strong></div>
+            <div class="price-row"><span>90 minutes</span><strong class="cash-price">$110</strong><strong>$103</strong></div>
+          </div>
+          <button class="btn setmore-trigger setmore-launcher" type="button">Book Bodywork</button>
+        </div>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-carousel" data-carousel>
+          <span class="service-label">Together</span>
+          <img class="active" src="https://i.pinimg.com/736x/ac/a6/69/aca669d5a5fe654a32f0f6b3c5138275.jpg" alt="Couple massage room prepared for two guests" loading="lazy" />
+          <img src="https://i.pinimg.com/736x/8d/88/02/8d88021e4d32ed8abd1452b7f48ce00b.jpg" alt="Relaxing couple massage atmosphere" loading="lazy" />
+          <img src="https://i.pinimg.com/1200x/07/13/62/0713626b6e91eb53a1b7b60a3d0dfd8e.jpg" alt="Private couple massage setting" loading="lazy" />
+          <div class="carousel-dots" aria-label="Couple massage images">
+            <button class="carousel-dot active" type="button" aria-label="View couple massage image 1"></button><button class="carousel-dot" type="button" aria-label="View couple massage image 2"></button><button class="carousel-dot" type="button" aria-label="View couple massage image 3"></button>
+          </div>
+        </div>
+        <div class="service-content">
+          <div class="service-heading-row"><h3>Couple Massage</h3><span class="service-type">60 min</span></div>
+          <p class="service-description">Share a calm hour with someone close to you in a setting designed for two. It is an easy way to step away from a full schedule and enjoy quiet time together.</p>
+          <div class="service-benefit">A thoughtful choice for partners, friends or family members who would like to relax during the same appointment.</div>
+          <div class="price-table" aria-label="Couple massage pricing">
+            <div class="price-header"><span>Duration</span><span>Cash</span><span>Credit</span></div>
+            <div class="price-row"><span>60 minutes</span><strong class="cash-price">$130</strong><strong>$133</strong></div>
+          </div>
+          <button class="btn setmore-trigger setmore-launcher" type="button">Book Couple Massage</button>
+        </div>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-carousel" data-carousel>
+          <span class="service-label">Foot Rub</span>
+          <img class="active" src="https://i.pinimg.com/1200x/6a/df/fe/6adffe5706bdce88dd2d2d0fc6875398.jpg" alt="Comforting foot rub in a relaxing setting" loading="lazy" />
+          <img src="https://i.pinimg.com/1200x/71/a4/b7/71a4b75a19fbadf33bc6dc340e91340c.jpg" alt="Relaxing foot massage experience" loading="lazy" />
+          <img src="https://i.pinimg.com/736x/19/1e/83/191e837a24d9e5efd7f015539b78c373.jpg" alt="Calm foot rub appointment" loading="lazy" />
+          <div class="carousel-dots" aria-label="Foot rub images">
+            <button class="carousel-dot active" type="button" aria-label="View foot rub image 1"></button><button class="carousel-dot" type="button" aria-label="View foot rub image 2"></button><button class="carousel-dot" type="button" aria-label="View foot rub image 3"></button>
+          </div>
+        </div>
+        <div class="service-content">
+          <div class="service-heading-row"><h3>Foot Rub</h3><span class="service-type">30 · 60 min</span></div>
+          <p class="service-description">A focused option for tired feet after long hours of standing, walking, shopping or travel. Choose a shorter visit or give yourself a full hour to settle in.</p>
+          <div class="service-benefit">Especially appealing after a demanding day on your feet or when you want a focused, uncomplicated relaxation experience.</div>
+          <div class="price-table" aria-label="Foot rub pricing">
+            <div class="price-header"><span>Duration</span><span>Cash</span><span>Credit</span></div>
+            <div class="price-row"><span>30 minutes</span><strong class="cash-price">$40</strong><strong>$43</strong></div>
+            <div class="price-row"><span>60 minutes</span><strong class="cash-price">$60</strong><strong>$63</strong></div>
+          </div>
+          <button class="btn setmore-trigger setmore-launcher" type="button">Book Foot Rub</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- GALLERY -->
+<section class="gallery-section" aria-label="Midtow Massage atmosphere">
+  <div class="container">
+    <div class="gallery-head reveal">
+      <div><p class="section-kicker">Atmosphere</p><h2 class="section-title">Warm, composed and quietly inviting.</h2></div>
+      <p class="section-copy">A visual expression of the comfort, privacy and restful mood that shape the Midtow Massage experience.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="gallery-item reveal"><img src="https://i.pinimg.com/736x/86/47/ef/8647ef5b51553a8e57ca32e6b2ec74f0.jpg" alt="Warm and calm massage atmosphere" loading="lazy" /><figcaption class="gallery-overlay"><span>Unhurried Comfort</span></figcaption></figure>
+      <figure class="gallery-item reveal"><img src="https://i.pinimg.com/736x/4b/18/78/4b18785283d7086b596c4c44777599d1.jpg" alt="Relaxing foot rub environment" loading="lazy" /><figcaption class="gallery-overlay"><span>Quiet Details</span></figcaption></figure>
+      <figure class="gallery-item reveal"><img src="https://i.pinimg.com/1200x/dc/19/10/dc1910a382684fb1ef96f192e94b3886.jpg" alt="Calm couple massage room" loading="lazy" /><figcaption class="gallery-overlay"><span>Space for Two</span></figcaption></figure>
+      <figure class="gallery-item reveal"><img src="https://i.pinimg.com/736x/f6/33/48/f6334826491861572c8e532a6a099cdc.jpg" alt="Elegant and private bodywork setting" loading="lazy" /><figcaption class="gallery-overlay"><span>A Softer Pace</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="container">
+    <div class="booking-shell reveal">
+      <div class="booking-visual">
+        <div class="booking-visual-content"><span class="eyebrow">Online reservations</span><h3>Choose a time that feels right.</h3><p>The Setmore booking window opens without leaving this website, making it easy to review available appointments.</p></div>
+      </div>
+      <div class="booking-content">
+        <p class="section-kicker">Book Your Visit</p><h2>Reserve online in a few simple steps.</h2>
+        <p>Use the secure Setmore booking page to review current availability and request your preferred Midtow Massage appointment.</p>
+        <div class="booking-steps">
+          <div class="booking-step"><span class="booking-step-number">1</span><div><h3>Choose your service</h3><p>Select Bodywork, Couple Massage or Foot Rub.</p></div></div>
+          <div class="booking-step"><span class="booking-step-number">2</span><div><h3>Select an available time</h3><p>Review available appointments between 8:30 AM and 10:30 PM.</p></div></div>
+          <div class="booking-step"><span class="booking-step-number">3</span><div><h3>Complete your reservation</h3><p>Enter the requested contact details and confirm your booking.</p></div></div>
+        </div>
+        <div class="booking-actions"><button class="btn setmore-trigger setmore-launcher" type="button">Book Now</button><span class="hours-pill">8:30 AM–10:30 PM</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="reviews-head reveal"><p class="section-kicker">Guest Impressions</p><h2 class="section-title">The details people remember.</h2></div>
+  <div class="marquee-wrap" aria-label="Guest impressions">
+    <div class="marquee-row">
+      <article class="review-card"><div class="review-stars" aria-label="Five stars">★★★★★</div><blockquote>“The space felt calm from the moment I walked in. Everything was clean, quiet and easy.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card"><div class="review-stars" aria-label="Five stars">★★★★★</div><blockquote>“Online booking was straightforward, and the atmosphere never felt rushed or crowded.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card"><div class="review-stars" aria-label="Five stars">★★★★★</div><blockquote>“A comfortable place to step away from a long week. The quiet environment made a real difference.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card"><div class="review-stars" aria-label="Five stars">★★★★★</div><blockquote>“The posted prices were clear, the room felt private and the entire visit was uncomplicated.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card"><div class="review-stars" aria-label="Five stars">★★★★★</div><blockquote>“I appreciated the clean setting and the chance to relax without distractions.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card" aria-hidden="true"><div class="review-stars">★★★★★</div><blockquote>“The space felt calm from the moment I walked in. Everything was clean, quiet and easy.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card" aria-hidden="true"><div class="review-stars">★★★★★</div><blockquote>“Online booking was straightforward, and the atmosphere never felt rushed or crowded.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card" aria-hidden="true"><div class="review-stars">★★★★★</div><blockquote>“A comfortable place to step away from a long week. The quiet environment made a real difference.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card" aria-hidden="true"><div class="review-stars">★★★★★</div><blockquote>“The posted prices were clear, the room felt private and the entire visit was uncomplicated.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card" aria-hidden="true"><div class="review-stars">★★★★★</div><blockquote>“I appreciated the clean setting and the chance to relax without distractions.”</blockquote><cite>Guest Impression</cite></article>
+    </div>
+    <div class="marquee-row reverse">
+      <article class="review-card"><div class="review-stars" aria-label="Five stars">★★★★★</div><blockquote>“The foot rub was a convenient way to unwind after spending most of the day standing.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card"><div class="review-stars" aria-label="Five stars">★★★★★</div><blockquote>“The couple appointment felt peaceful and gave us quiet time together away from our usual schedule.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card"><div class="review-stars" aria-label="Five stars">★★★★★</div><blockquote>“The environment was warm and welcoming, with enough privacy to truly settle in.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card"><div class="review-stars" aria-label="Five stars">★★★★★</div><blockquote>“I liked having several appointment lengths to choose from and knowing the price before arriving.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card"><div class="review-stars" aria-label="Five stars">★★★★★</div><blockquote>“A simple, quiet experience with a clean room and a relaxed pace from beginning to end.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card" aria-hidden="true"><div class="review-stars">★★★★★</div><blockquote>“The foot rub was a convenient way to unwind after spending most of the day standing.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card" aria-hidden="true"><div class="review-stars">★★★★★</div><blockquote>“The couple appointment felt peaceful and gave us quiet time together away from our usual schedule.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card" aria-hidden="true"><div class="review-stars">★★★★★</div><blockquote>“The environment was warm and welcoming, with enough privacy to truly settle in.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card" aria-hidden="true"><div class="review-stars">★★★★★</div><blockquote>“I liked having several appointment lengths to choose from and knowing the price before arriving.”</blockquote><cite>Guest Impression</cite></article>
+      <article class="review-card" aria-hidden="true"><div class="review-stars">★★★★★</div><blockquote>“A simple, quiet experience with a clean room and a relaxed pace from beginning to end.”</blockquote><cite>Guest Impression</cite></article>
+    </div>
+  </div>
+</section>
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container faq-layout">
+    <div class="faq-aside reveal">
+      <p class="section-kicker">Before You Arrive</p><h2 class="section-title">A few helpful details.</h2>
+      <p class="section-copy">Book online at any time, or call the store when you need help with availability or directions.</p>
+      <div class="faq-contact"><p>Have a question that is not listed here?</p><a href="tel:+19189360251">Call +1 (918) 936-0251</a></div>
+    </div>
+    <div class="accordion reveal">
+      <article class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1"><span>How early should I arrive?</span><span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-answer" id="faq-answer-1"><div><p>Arriving approximately 5 to 10 minutes before your scheduled time is generally helpful. This gives you a moment to settle in without feeling rushed.</p></div></div>
+      </article>
+      <article class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2"><span>Can I get a massage if I have an injury?</span><span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-answer" id="faq-answer-2"><div><p>Contact a qualified healthcare professional before booking when you have a recent injury, significant pain, a medical condition or concerns about whether massage is appropriate.</p></div></div>
+      </article>
+      <article class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3"><span>What is your cancellation policy?</span><span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-answer" id="faq-answer-3"><div><p>Please cancel or reschedule as early as possible if your plans change. Review the current booking terms shown during the Setmore reservation process or call Midtow Massage for assistance.</p></div></div>
+      </article>
+      <article class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4"><span>Is there parking available?</span><span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-answer" id="faq-answer-4"><div><p>Parking conditions can vary around the location. Please call before your visit for current parking guidance near 3336 E 32nd St Ste 107.</p></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid reveal">
+      <div class="contact-details">
+        <p class="section-kicker">Contact &amp; Location</p><h2>Visit Midtow Massage in Tulsa.</h2>
+        <p>Reserve online or call Midtow Massage when you need help with availability, directions or your appointment.</p>
+        <dl class="contact-list">
+          <div class="contact-row"><dt>Address</dt><dd>3336 E 32nd St Ste 107, Tulsa, OK 74135, United States</dd></div>
+          <div class="contact-row"><dt>Telephone</dt><dd><a href="tel:+19189360251">+1 (918) 936-0251</a></dd></div>
+          <div class="contact-row"><dt>Hours</dt><dd>8:30 AM–10:30 PM</dd></div>
+          <div class="contact-row"><dt>Plus Code</dt><dd>42RQ+47 Tulsa, Oklahoma</dd></div>
+        </dl>
+        <div class="button-row">
+          <button class="btn setmore-trigger setmore-launcher" type="button">Book Now</button>
+          <a class="btn btn-dark" href="tel:+19189360251">Call Midtow Massage</a>
+          <a class="btn btn-light" href="https://www.google.com/maps/dir/?api=1&amp;destination=3336+E+32nd+St+Ste+107%2C+Tulsa%2C+OK+74135" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe title="Map showing Midtow Massage at 3336 E 32nd St Ste 107, Tulsa, Oklahoma" src="https://www.google.com/maps?q=3336+E+32nd+St+Ste+107,+Tulsa,+OK+74135&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand"><h2>Midtow Massage</h2><p>A warm, private Tulsa setting for bodywork, couple massage and foot rub appointments with convenient online booking.</p></div>
+      <div class="footer-column"><h3>Explore</h3><div class="footer-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#services">Services &amp; Pricing</a><a href="#booking">Booking</a><a href="#faq">FAQ</a></div></div>
+      <div class="footer-column"><h3>Visit</h3><div class="footer-links"><span>3336 E 32nd St Ste 107</span><span>Tulsa, OK 74135</span><a href="tel:+19189360251">+1 (918) 936-0251</a><span>8:30 AM–10:30 PM</span></div></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="currentYear"></span> K Massage. All rights reserved.</span><a href="#home">Return to top ↑</a></div>
+  </div>
+</footer>
+<script>
+/* HEADER SCROLL STATE */
+const siteHeader = document.getElementById("siteHeader");
+function updateHeader(){siteHeader.classList.toggle("scrolled",window.scrollY>30);}
+updateHeader();
+window.addEventListener("scroll",updateHeader,{passive:true});
 
-  <script>
-    /* =========================================================
-       HEADER SCROLL STATE
-    ========================================================= */
-    const siteHeader = document.getElementById("siteHeader");
+/* MOBILE NAVIGATION */
+const menuToggle=document.getElementById("menuToggle");
+const mobilePanel=document.getElementById("mobilePanel");
+const mobileLinks=mobilePanel.querySelectorAll("a");
+function setMenuState(open){
+  menuToggle.setAttribute("aria-expanded",String(open));
+  menuToggle.setAttribute("aria-label",open?"Close navigation menu":"Open navigation menu");
+  mobilePanel.classList.toggle("open",open);
+  mobilePanel.setAttribute("aria-hidden",String(!open));
+  document.body.classList.toggle("menu-open",open);
+}
+menuToggle.addEventListener("click",()=>setMenuState(menuToggle.getAttribute("aria-expanded")!=="true"));
+mobileLinks.forEach(link=>link.addEventListener("click",()=>setMenuState(false)));
+document.addEventListener("keydown",event=>{if(event.key==="Escape")setMenuState(false);});
 
-    function updateHeader() {
-      siteHeader.classList.toggle("scrolled", window.scrollY > 30);
-    }
+/* SETMORE BUTTON LAUNCHERS */
+const setmorePrimaryButton=document.getElementById("Anywhere_button_iframe");
+document.querySelectorAll(".setmore-launcher").forEach(button=>{
+  button.addEventListener("click",()=>{
+    setMenuState(false);
+    if(setmorePrimaryButton){setmorePrimaryButton.click();}
+    else{window.location.href="https://kmassage63ie.setmore.com";}
+  });
+});
 
-    updateHeader();
-    window.addEventListener("scroll", updateHeader, { passive: true });
+/* HERO BACKGROUND CAROUSEL: six slides, automatic fade every 6 seconds */
+const heroSlides=Array.from(document.querySelectorAll(".hero-slide"));
+const heroDotsContainer=document.getElementById("heroDots");
+const heroControls=document.querySelector(".hero-controls");
+const heroPause=document.getElementById("heroPause");
+const reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)");
+const heroLabels=["Original photo 1","Original photo 2","Original photo 3","Original photo 4","Spa massage bed","Spa bed with candle and towels"];
+const heroDots=heroSlides.map((slide,index)=>{
+  const dot=document.createElement("button");
+  dot.className="hero-dot";
+  dot.type="button";
+  dot.setAttribute("aria-label","View "+(heroLabels[index]||"photo "+(index+1)));
+  heroDotsContainer.appendChild(dot);
+  return dot;
+});
+let heroIndex=0;
+let heroTimer=null;
+let heroPaused=reducedMotion.matches;
+function showHeroSlide(index){
+  heroIndex=(index+heroSlides.length)%heroSlides.length;
+  heroSlides.forEach((slide,i)=>slide.classList.toggle("active",i===heroIndex));
+  heroDots.forEach((dot,i)=>{
+    dot.classList.toggle("active",i===heroIndex);
+    dot.setAttribute("aria-current",String(i===heroIndex));
+  });
+}
+function updateHeroTimer(){
+  window.clearInterval(heroTimer);
+  heroTimer=null;
+  if(!heroPaused && !document.hidden && heroSlides.length>1){
+    heroTimer=window.setInterval(()=>showHeroSlide(heroIndex+1),6000);
+  }
+  heroPause.textContent=heroPaused?"▶":"Ⅱ";
+  heroPause.setAttribute("aria-label",heroPaused?"Play slideshow":"Pause slideshow");
+}
+function navigateHero(index){showHeroSlide(index);updateHeroTimer();}
+document.getElementById("heroPrev").addEventListener("click",()=>navigateHero(heroIndex-1));
+document.getElementById("heroNext").addEventListener("click",()=>navigateHero(heroIndex+1));
+heroDots.forEach((dot,index)=>dot.addEventListener("click",()=>navigateHero(index)));
+heroPause.addEventListener("click",()=>{heroPaused=!heroPaused;updateHeroTimer();});
+document.addEventListener("visibilitychange",updateHeroTimer);
+if(typeof reducedMotion.addEventListener==="function"){
+  reducedMotion.addEventListener("change",event=>{heroPaused=event.matches;updateHeroTimer();});
+}
+if(heroSlides.length>1){
+  heroControls.hidden=false;
+  showHeroSlide(0);
+  updateHeroTimer();
+}
 
-    /* =========================================================
-       MOBILE NAVIGATION
-    ========================================================= */
-    const menuToggle = document.getElementById("menuToggle");
-    const mobilePanel = document.getElementById("mobilePanel");
-    const mobileLinks = mobilePanel.querySelectorAll("a");
-
-    function setMenuState(open) {
-      menuToggle.setAttribute("aria-expanded", String(open));
-      menuToggle.setAttribute(
-        "aria-label",
-        open ? "Close navigation menu" : "Open navigation menu"
-      );
-
-      mobilePanel.classList.toggle("open", open);
-      mobilePanel.setAttribute("aria-hidden", String(!open));
-      document.body.classList.toggle("menu-open", open);
-    }
-
-    menuToggle.addEventListener("click", () => {
-      const isOpen =
-        menuToggle.getAttribute("aria-expanded") === "true";
-
-      setMenuState(!isOpen);
+/* SERVICE IMAGE CAROUSELS */
+document.querySelectorAll("[data-carousel]").forEach((carousel,carouselIndex)=>{
+  const images=Array.from(carousel.querySelectorAll("img"));
+  const dots=Array.from(carousel.querySelectorAll(".carousel-dot"));
+  let index=0;
+  let timer;
+  function showSlide(nextIndex){
+    index=nextIndex;
+    images.forEach((image,i)=>image.classList.toggle("active",i===index));
+    dots.forEach((dot,i)=>{
+      dot.classList.toggle("active",i===index);
+      dot.setAttribute("aria-current",String(i===index));
     });
+  }
+  function startCarousel(){
+    if(images.length<2||reducedMotion.matches)return;
+    timer=window.setInterval(()=>showSlide((index+1)%images.length),4300+carouselIndex*450);
+  }
+  function restartCarousel(){window.clearInterval(timer);startCarousel();}
+  dots.forEach((dot,dotIndex)=>dot.addEventListener("click",()=>{showSlide(dotIndex);restartCarousel();}));
+  showSlide(0);
+  startCarousel();
+});
 
-    mobileLinks.forEach((link) => {
-      link.addEventListener("click", () => setMenuState(false));
+/* FAQ ACCORDION */
+const faqQuestions=document.querySelectorAll(".faq-question");
+faqQuestions.forEach(question=>{
+  question.addEventListener("click",()=>{
+    const item=question.closest(".faq-item");
+    const isOpen=item.classList.contains("open");
+    faqQuestions.forEach(otherQuestion=>{
+      otherQuestion.closest(".faq-item").classList.remove("open");
+      otherQuestion.setAttribute("aria-expanded","false");
     });
+    if(!isOpen){item.classList.add("open");question.setAttribute("aria-expanded","true");}
+  });
+});
 
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") {
-        setMenuState(false);
-      }
+/* SCROLL REVEAL */
+const revealElements=document.querySelectorAll(".reveal");
+if("IntersectionObserver" in window){
+  const revealObserver=new IntersectionObserver((entries,observer)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}
     });
-
-    /* =========================================================
-       SETMORE BUTTON LAUNCHERS
-       All secondary Book Now buttons trigger the official
-       Setmore Anywhere button without duplicating its required ID.
-    ========================================================= */
-    const setmorePrimaryButton =
-      document.getElementById("Anywhere_button_iframe");
-
-    document.querySelectorAll(".setmore-launcher").forEach((button) => {
-      button.addEventListener("click", () => {
-        setMenuState(false);
-
-        if (setmorePrimaryButton) {
-          setmorePrimaryButton.click();
-        } else {
-          window.location.href =
-            "https://kmassage63ie.setmore.com";
-        }
-      });
-    });
-
-    /* =========================================================
-       HERO BACKGROUND CAROUSEL
-    ========================================================= */
-    const heroSlides =
-      Array.from(document.querySelectorAll(".hero-slide"));
-
-    let heroIndex = 0;
-
-    function showHeroSlide(index) {
-      heroSlides.forEach((slide, slideIndex) => {
-        slide.classList.toggle("active", slideIndex === index);
-      });
-    }
-
-    if (heroSlides.length > 1) {
-      window.setInterval(() => {
-        heroIndex = (heroIndex + 1) % heroSlides.length;
-        showHeroSlide(heroIndex);
-      }, 6000);
-    }
-
-    /* =========================================================
-       SERVICE IMAGE CAROUSELS
-    ========================================================= */
-    document
-      .querySelectorAll("[data-carousel]")
-      .forEach((carousel, carouselIndex) => {
-        const images = Array.from(
-          carousel.querySelectorAll("img")
-        );
-
-        const dots = Array.from(
-          carousel.querySelectorAll(".carousel-dot")
-        );
-
-        let index = 0;
-        let timer;
-
-        function showSlide(nextIndex) {
-          index = nextIndex;
-
-          images.forEach((image, imageIndex) => {
-            image.classList.toggle(
-              "active",
-              imageIndex === index
-            );
-          });
-
-          dots.forEach((dot, dotIndex) => {
-            dot.classList.toggle(
-              "active",
-              dotIndex === index
-            );
-
-            dot.setAttribute(
-              "aria-current",
-              dotIndex === index ? "true" : "false"
-            );
-          });
-        }
-
-        function startCarousel() {
-          if (images.length < 2) {
-            return;
-          }
-
-          timer = window.setInterval(() => {
-            showSlide((index + 1) % images.length);
-          }, 4300 + carouselIndex * 450);
-        }
-
-        function restartCarousel() {
-          window.clearInterval(timer);
-          startCarousel();
-        }
-
-        dots.forEach((dot, dotIndex) => {
-          dot.addEventListener("click", () => {
-            showSlide(dotIndex);
-            restartCarousel();
-          });
-        });
-
-        showSlide(0);
-        startCarousel();
-      });
-
-    /* =========================================================
-       FAQ ACCORDION
-    ========================================================= */
-    const faqQuestions =
-      document.querySelectorAll(".faq-question");
-
-    faqQuestions.forEach((question) => {
-      question.addEventListener("click", () => {
-        const item = question.closest(".faq-item");
-        const isOpen = item.classList.contains("open");
-
-        faqQuestions.forEach((otherQuestion) => {
-          const otherItem =
-            otherQuestion.closest(".faq-item");
-
-          otherItem.classList.remove("open");
-          otherQuestion.setAttribute(
-            "aria-expanded",
-            "false"
-          );
-        });
-
-        if (!isOpen) {
-          item.classList.add("open");
-          question.setAttribute("aria-expanded", "true");
-        }
-      });
-    });
-
-    /* =========================================================
-       SCROLL REVEAL
-    ========================================================= */
-    const revealElements =
-      document.querySelectorAll(".reveal");
-
-    if ("IntersectionObserver" in window) {
-      const revealObserver = new IntersectionObserver(
-        (entries, observer) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("visible");
-              observer.unobserve(entry.target);
-            }
-          });
-        },
-        {
-          threshold: 0.12,
-          rootMargin: "0px 0px -40px"
-        }
-      );
-
-      revealElements.forEach((element) => {
-        revealObserver.observe(element);
-      });
-    } else {
-      revealElements.forEach((element) => {
-        element.classList.add("visible");
-      });
-    }
-
-    /* =========================================================
-       FOOTER YEAR
-    ========================================================= */
-    document.getElementById("currentYear").textContent =
-      new Date().getFullYear();
-  </script>
+  },{threshold:.12,rootMargin:"0px 0px -40px"});
+  revealElements.forEach(element=>revealObserver.observe(element));
+}else{
+  revealElements.forEach(element=>element.classList.add("visible"));
+}
+/* FOOTER YEAR */
+document.getElementById("currentYear").textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
